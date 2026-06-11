@@ -1,0 +1,64 @@
+---
+title: "Por que o seu primeiro agente de IA deveria resolver problemas internos, não de frente ao cliente"
+description: "O instinto é montar um chatbot público para impressionar. Mas os primeiros agentes que funcionam são os chatos, internos, sem pressão de marca. Por quê."
+date: "2026-04-22"
+author: "Timewise Labs"
+tags: ["ia", "agentes"]
+---
+
+Quando uma empresa decide começar a usar IA pra valer, quase sempre a primeira ideia é a mais visível: um chatbot na home page, um assistente para clientes, uma experiência "wow" que mostre que estamos modernos. É a pior primeira aposta possível. Aqui o porquê, e o que fazer em vez disso.
+
+## O problema de começar de frente ao cliente
+
+**O custo do erro é alto.** Se o seu agente dá uma resposta errada para um cliente, tem screenshot, tem reclamação no Twitter, tem dano de marca. O piso de qualidade para uma experiência pública é 95%+ de acertos, e chegar lá do zero, num domínio que você está apenas aprendendo, leva muito mais tempo do que as pessoas esperam.
+
+**O feedback loop é lento.** Detectar que o agente está respondendo mal em produção não é trivial. Você precisa de monitoramento de qualidade, avaliação humana de respostas, dashboard de drift. Construir tudo isso ao mesmo tempo que o agente, sem experiência prévia, é subótimo.
+
+**O pessoal do negócio espera mágica.** Um chatbot para clientes ativa expectativas enormes. Se não responder 24/7 com qualidade humana em oito idiomas com senso de humor, o projeto é percebido como fracasso, mesmo tecnicamente funcionando bem.
+
+## Por que back-office é melhor
+
+**O usuário é paciente e cúmplice.** Seu time interno entende que o sistema está aprendendo. Se o agente classificar mal um email, alguém arruma e melhora o sistema. Sem drama.
+
+**O custo do erro é baixo.** Se o agente resumir mal uma transcrição do Gong para um Account Executive, o AE dá menos peso ao resumo. Se o agente classificar mal um ticket, alguém re-classifica. A operação segue.
+
+**O feedback loop é rápido.** Seu time te diz diariamente o que funciona e o que não funciona. Essa informação é ouro para iterar.
+
+**Você aprende o seu próprio modelo de "o que significa correto".** Antes de expor um cliente, você precisa ter definido critérios claros de sucesso num domínio pequeno. O back-office te dá esse laboratório.
+
+## Casos típicos de back-office que funcionam
+
+- Classificação e roteamento de emails de suporte recebidos.
+- Geração de drafts de resposta para tickets repetitivos (com humano no loop).
+- Extração de campos-chave de documentos (notas fiscais, contratos, formulários).
+- Assistente sobre a documentação interna (wiki, manuais, playbooks).
+- Resumos automáticos de calls (Gong, transcrições).
+- Análise qualitativa massiva de feedback de clientes.
+
+Note um padrão: nenhum desses precisa ser perfeito. Todos são melhoráveis com feedback humano.
+
+## A progressão natural
+
+Depois de seis a doze meses com agentes funcionando em back-office, você vai ter:
+
+- Um time interno que entende como avaliar IA.
+- Pipelines de monitoramento e observabilidade testados.
+- Padrões de integração com seus sistemas internos.
+- Uma estimativa realista de custo por interação.
+- Casos onde você sabe exatamente onde o modelo erra.
+
+Com essa base, lançar algo de frente ao cliente é factível e razoável. Antes disso, é aposta.
+
+## A exceção
+
+Se o seu produto é um assistente de IA (ou seja, a IA *é* o produto), obviamente você não pode começar por back-office. Mas essa não é a empresa média na América Latina avaliando "o que fazer com IA". Para 95% das empresas que recebemos, a primeira aposta certa é interna.
+
+## Como medir se o primeiro agente está funcionando
+
+Três métricas, simples:
+
+1. **Volume processado.** Quantas tarefas por dia ele está lidando? Se são 10, é piloto. Se são 1.000, é produção.
+2. **Taxa de override humano.** Das decisões que ele toma, quantas um humano muda? Se mais de 30%, o modelo não está pronto. Se menos de 5%, está super-restrito.
+3. **Tempo economizado.** Quantas horas-pessoa libera por semana? Se você não consegue responder isso, não está medindo o que importa.
+
+Se quer ajuda escolhendo e construindo seu primeiro caso de uso, [vamos conversar](/pt/contact). A gente faz em 4 a 6 semanas e fica funcionando.

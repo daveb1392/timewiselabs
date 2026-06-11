@@ -1,0 +1,395 @@
+{
+  "metadata": {
+    "siteName": "Timewise Labs",
+    "title": "Timewise Labs — Consultoria de dados e IA para a América Latina",
+    "description": "Consultoria em análise de dados e inteligência artificial para empresas no Brasil, Argentina e Paraguai. Estratégia, implementação e times fracionados.",
+    "ogLocale": "pt_BR"
+  },
+  "nav": {
+    "home": "Início",
+    "services": "Serviços",
+    "caseStudies": "Casos",
+    "blog": "Blog",
+    "about": "Quem somos",
+    "contact": "Contato",
+    "bookCall": "Agendar uma conversa"
+  },
+  "languageSwitcher": {
+    "label": "Idioma",
+    "es": "Español",
+    "pt": "Português"
+  },
+  "hero": {
+    "eyebrow": "Consultoria de dados e IA · América Latina",
+    "title": "Transformamos dados em decisões, e decisões em resultados",
+    "subtitle": "Trabalhamos com empresas no Brasil, Argentina e Paraguai para desenhar, implementar e operar plataformas de dados modernas e casos de uso de inteligência artificial que geram valor real.",
+    "ctaPrimary": "Vamos conversar sobre seu projeto",
+    "ctaSecondary": "Ver serviços"
+  },
+  "trustBar": {
+    "label": "Time com experiência em empresas como"
+  },
+  "services": {
+    "sectionTitle": "O que fazemos",
+    "sectionSubtitle": "Duas áreas, uma mesma abordagem: foco, clareza e entregas que de fato são usadas.",
+    "viewAll": "Ver todos os serviços",
+    "dataAnalytics": {
+      "title": "Análise de dados",
+      "summary": "Desenhamos e construímos plataformas de dados modernas sobre BigQuery, Snowflake, dbt e Looker ou Omni. Da ingestão ao dashboard, com modelagem disciplinada e documentação que dura.",
+      "bullets": [
+        "Arquitetura de data warehouse e pipelines",
+        "Modelagem em dbt e camada semântica",
+        "Dashboards e autoatendimento para o negócio",
+        "Migrações de Looker para Omni ou outras plataformas"
+      ],
+      "cta": "Conhecer o serviço"
+    },
+    "aiConsulting": {
+      "title": "Consultoria em IA",
+      "summary": "Identificamos os casos de uso de IA com melhor retorno para o seu negócio e os levamos à produção. Estratégia, protótipos e implantações integradas aos seus sistemas existentes.",
+      "bullets": [
+        "Descoberta e priorização de casos de uso",
+        "Protótipos com LLMs e agentes",
+        "Integração com seu stack atual",
+        "Capacitação do seu time interno"
+      ],
+      "cta": "Conhecer o serviço"
+    }
+  },
+  "whyUs": {
+    "sectionTitle": "Por que Timewise Labs",
+    "items": [
+      {
+        "title": "Presença na América Latina",
+        "body": "Sede em Assunção, com experiência no Brasil, Argentina e Paraguai. Entendemos o contexto local e a linguagem do negócio."
+      },
+      {
+        "title": "Time sênior",
+        "body": "Consultores com experiência em empresas globais aplicando o que aprenderam no contexto regional, sem complicar o que pode ser simples."
+      },
+      {
+        "title": "Foco em valor",
+        "body": "Priorizamos o que de fato move o ponteiro. Menos slide, mais entrega que é usada no dia seguinte."
+      },
+      {
+        "title": "Trabalho próximo",
+        "body": "Trabalhamos lado a lado com o seu time, não acima dele. Deixamos capacidade instalada, não dependência."
+      }
+    ]
+  },
+  "ctaBanner": {
+    "title": "Pronto para começar?",
+    "subtitle": "Uma conversa de 30 minutos para entender o seu contexto e ver se faz sentido trabalharmos juntos.",
+    "cta": "Agendar conversa"
+  },
+  "servicesPage": {
+    "title": "Serviços",
+    "subtitle": "Acompanhamos sua empresa da estratégia à implementação, em dados e inteligência artificial."
+  },
+  "dataAnalyticsPage": {
+    "title": "Análise de dados",
+    "intro": "Plataformas de dados modernas, modeladas com disciplina, com dashboards que o negócio realmente usa.",
+    "sections": [
+      {
+        "heading": "O que entregamos",
+        "items": [
+          "Arquitetura de data warehouse: BigQuery, Snowflake, Postgres analítico.",
+          "Modelagem em dbt com testes, documentação e versionamento.",
+          "Camada semântica e dashboards em Looker ou Omni.",
+          "Migrações de plataforma sem interromper o negócio.",
+          "Auditoria e melhoria de stacks de dados existentes."
+        ]
+      },
+      {
+        "heading": "Como trabalhamos",
+        "items": [
+          "Descoberta de duas semanas para mapear o estado atual e priorizar.",
+          "Entregas incrementais a cada duas semanas, com valor visível.",
+          "Documentação que sobrevive ao consultor.",
+          "Transferência ativa para o seu time interno."
+        ]
+      }
+    ],
+    "cta": "Vamos conversar sobre sua plataforma"
+  },
+  "aiConsultingPage": {
+    "title": "Consultoria em IA",
+    "intro": "IA aplicada com critério. Identificamos casos de uso com retorno claro e os levamos à produção, integrados aos seus sistemas.",
+    "sections": [
+      {
+        "heading": "O que entregamos",
+        "items": [
+          "Descoberta de casos de uso priorizados por impacto e viabilidade.",
+          "Protótipos rápidos com LLMs e ferramentas de agentes.",
+          "Integração com CRM, ERP, data warehouse e ferramentas internas.",
+          "Implantação em produção com observabilidade e guardrails.",
+          "Capacitação interna para que seu time estenda o que foi construído."
+        ]
+      },
+      {
+        "heading": "Como trabalhamos",
+        "items": [
+          "Workshop inicial para alinhar oportunidades e restrições.",
+          "Protótipo em quatro a seis semanas, com feedback de usuários reais.",
+          "Plano claro de produção se o protótipo demonstrar valor.",
+          "Sem lock-in: trabalhamos com seus modelos, sua nuvem e suas ferramentas."
+        ]
+      }
+    ],
+    "cta": "Vamos falar sobre o seu caso"
+  },
+  "aboutPage": {
+    "title": "Sobre a Timewise Labs",
+    "lead": "Somos uma consultoria de dados e inteligência artificial com base em Assunção, Paraguai, atendendo empresas em toda a América Latina.",
+    "paragraphs": [
+      "Nascemos para aproximar a consultoria de dados e IA de nível global do contexto regional, com foco em empresas que precisam de resultados concretos e não de apresentações bonitas.",
+      "Combinamos experiência internacional com conhecimento de campo: entendemos como opera um time de finanças em Assunção, como pensa um comercial em Buenos Aires e o que precisa um diretor de operações em São Paulo.",
+      "Não vendemos horas, vendemos resultados. Trabalhamos em sprints curtos, deixamos documentação útil e formamos seu time para que a solução continue funcionando quando partirmos."
+    ],
+    "company": {
+      "heading": "Dados da empresa",
+      "name": "Timewise Labs E.A.S. Unipersonal",
+      "ruc": "RUC: 80149468"
+    }
+  },
+  "contactPage": {
+    "title": "Vamos conversar",
+    "subtitle": "Conte-nos brevemente sobre a sua empresa e o desafio que você tem. Respondemos em menos de 24 horas úteis.",
+    "form": {
+      "name": "Nome",
+      "email": "Email corporativo",
+      "company": "Empresa",
+      "country": "País",
+      "message": "Conte-nos sobre o seu projeto",
+      "submit": "Enviar mensagem",
+      "submitting": "Enviando...",
+      "success": "Mensagem recebida. Entraremos em contato em breve.",
+      "error": "Algo deu errado. Tente novamente ou escreva diretamente."
+    },
+    "alternative": {
+      "heading": "Você também pode escrever diretamente",
+      "email": "hola@timewiselabs.io"
+    }
+  },
+  "privacyPage": {
+    "title": "Política de privacidade",
+    "lastUpdated": "Última atualização: 1 de junho de 2026",
+    "body": "A Timewise Labs E.A.S. Unipersonal respeita a sua privacidade. Coletamos apenas os dados necessários para responder às suas consultas e prestar nossos serviços. Não vendemos nem compartilhamos seus dados com terceiros sem o seu consentimento expresso. Para mais detalhes ou para exercer seus direitos sobre seus dados, escreva para hola@timewiselabs.io."
+  },
+  "termsPage": {
+    "title": "Termos e condições",
+    "lastUpdated": "Última atualização: 1 de junho de 2026",
+    "body": "O uso deste site implica a aceitação destes termos. Os conteúdos publicados são informativos e não constituem assessoria profissional vinculante. Qualquer engajamento com a Timewise Labs E.A.S. Unipersonal é regido por um contrato de serviços assinado separadamente."
+  },
+  "trustBar": {
+    "label": "Trabalhamos com o stack moderno de dados e IA",
+    "logos": ["BigQuery", "Snowflake", "dbt", "Looker", "Omni", "Anthropic", "OpenAI", "Postgres"]
+  },
+  "process": {
+    "sectionTitle": "Como trabalhamos",
+    "sectionSubtitle": "Um processo de quatro passos, calibrado para você ver valor já na primeira quinzena.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Descoberta",
+        "body": "Duas semanas para mapear sistemas, times, prioridades e gargalos reais. Saímos com um backlog priorizado por impacto e viabilidade."
+      },
+      {
+        "number": "02",
+        "title": "Protótipo",
+        "body": "Atacamos primeiro o que é mais arriscado. Um protótipo funcional em quatro a seis semanas, na sua nuvem, com seus dados, validado por usuários reais."
+      },
+      {
+        "number": "03",
+        "title": "Produção",
+        "body": "Endurecemos o protótipo: testes, observabilidade, guardrails, CI/CD. Colocamos em produção com plano de rollout e de suporte."
+      },
+      {
+        "number": "04",
+        "title": "Transferência",
+        "body": "Documentamos, capacitamos o seu time e deixamos capacidade instalada. Não vendemos dependência, vendemos autonomia."
+      }
+    ]
+  },
+  "faq": {
+    "sectionTitle": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "Vocês trabalham com empresas fora do Paraguai?",
+        "answer": "Sim. Embora a nossa sede esteja em Assunção, a maioria dos nossos projetos é com empresas no Brasil, Argentina e outros países da América Latina. Trabalhamos remoto e viajamos quando faz sentido."
+      },
+      {
+        "question": "Qual o porte de empresa que vocês atendem?",
+        "answer": "Desde startups série A que precisam da primeira plataforma de dados até corporações com stacks consolidados que querem modernizar camadas específicas. Se a conversa fizer sentido, dizemos na primeira call."
+      },
+      {
+        "question": "Como vocês cobram?",
+        "answer": "Cobramos por projeto fechado, por retainer mensal ou por hora, dependendo do tipo de trabalho. Na primeira conversa definimos o modelo que melhor encaixa."
+      },
+      {
+        "question": "Em quais idiomas vocês trabalham?",
+        "answer": "Português, espanhol e inglês. Toda nossa documentação interna e entregáveis podem ser feitos em qualquer um dos três."
+      },
+      {
+        "question": "Vocês exigem exclusividade?",
+        "answer": "Não. Trabalhamos com vários clientes em paralelo. Definimos cláusulas de não competição ou de proteção de informação quando faz sentido para o projeto."
+      },
+      {
+        "question": "Como começamos?",
+        "answer": "Uma conversa de 30 minutos para entender o seu contexto. Se fizer sentido, mandamos uma proposta concreta em 48 horas com escopo, timeline e preço."
+      }
+    ]
+  },
+  "caseStudies": {
+    "sectionTitle": "Tipos de projetos que fazemos",
+    "sectionSubtitle": "Não publicamos cases fechados de clientes por confidencialidade. Estes são os arquétipos de trabalho que mais entregamos.",
+    "viewAll": "Ver todos os arquétipos",
+    "items": [
+      {
+        "tag": "Modernização de plataforma",
+        "title": "Substituir reporting legado por um stack moderno",
+        "body": "Casos típicos: times que fecham o mês com SQL Server, Excel e planilhas coladas. Desenhamos um warehouse, modelamos em dbt, publicamos dashboards e deixamos o time em condições de operar sem nós."
+      },
+      {
+        "tag": "Migração de BI",
+        "title": "Sair do Looker (ou entrar) sem quebrar o negócio",
+        "body": "Mapeamento dos modelos existentes, migração para Omni ou outra ferramenta, validação em paralelo e rollout por domínios. O objetivo é não perder um único relatório crítico no caminho."
+      },
+      {
+        "tag": "IA aplicada",
+        "title": "Primeiro agente de IA em operações",
+        "body": "Identificamos um caso de uso com retorno claro (suporte por email, classificação de documentos, assistente interno) e o levamos à produção integrado aos seus sistemas. Começamos por back-office, não por frente ao cliente."
+      }
+    ]
+  },
+  "caseStudiesPage": {
+    "title": "Tipos de projetos que fazemos",
+    "subtitle": "Não publicamos cases fechados de clientes por confidencialidade. Estes são os arquétipos de trabalho que mais entregamos em projetos na América Latina."
+  },
+  "resources": {
+    "sectionTitle": "Recursos",
+    "sectionSubtitle": "Material prático para times de dados na América Latina. Acesso livre, sem formulários.",
+    "items": [
+      {
+        "tag": "Guia",
+        "title": "Como escolher seu primeiro data warehouse em 2026",
+        "body": "BigQuery, Snowflake ou Postgres analítico: critérios práticos para empresas na América Latina, com foco em custo, ecossistema e suporte regional.",
+        "cta": "Ler guia"
+      },
+      {
+        "tag": "Checklist",
+        "title": "Auditoria de um projeto dbt em 20 minutos",
+        "body": "Uma checklist de 12 pontos para avaliar a saúde de um projeto dbt existente antes de meter a mão.",
+        "cta": "Baixar checklist"
+      },
+      {
+        "tag": "Template",
+        "title": "Template de avaliação de casos de uso de IA",
+        "body": "Spreadsheet com critérios para priorizar casos de uso de IA por impacto, viabilidade técnica e risco. Usamos nos nossos workshops com clientes.",
+        "cta": "Baixar template"
+      },
+      {
+        "tag": "Repositório",
+        "title": "Starter de projeto dbt + BigQuery",
+        "body": "Repositório com estrutura inicial, naming conventions, testes básicos e CI pronto para forkar e começar.",
+        "cta": "Abrir no GitHub"
+      }
+    ]
+  },
+  "resourcesPage": {
+    "title": "Recursos",
+    "subtitle": "Material prático para times de dados na América Latina. Acesso livre, sem formulários.",
+    "comingSoon": "Mais recursos a caminho. Assine a newsletter para saber quando publicarmos."
+  },
+  "blog": {
+    "indexTitle": "Blog",
+    "indexSubtitle": "Notas, lições e opiniões de projetos reais em dados e IA, escritas para times na América Latina.",
+    "readMore": "Ler artigo",
+    "minRead": "min de leitura",
+    "backToBlog": "← Voltar ao blog"
+  },
+  "nav2": {
+    "blog": "Blog",
+    "caseStudies": "Casos",
+    "resources": "Recursos"
+  },
+  "anthropicProgram": {
+    "metaTitle": "Programa de certificação Anthropic — 10 vagas · Timewise Labs",
+    "metaDescription": "Buscamos 10 freelancers na América Latina para se certificarem como Anthropic Certified e entrarem no nosso programa de parceiros. Sem custo. Acompanhamento completo.",
+    "eyebrow": "Programa de certificação · 10 vagas abertas",
+    "title": "Certifique-se na Anthropic, sem pagar nada, e trabalhe com a gente",
+    "subtitle": "Estamos buscando 10 pessoas no Brasil, Argentina e Paraguai para se certificarem como Anthropic Certified, entrarem no nosso pool de freelancers e construírem com IA aplicada para clientes reais.",
+    "ctaPrimary": "Quero me candidatar",
+    "ctaSecondary": "Como funciona",
+    "valueHeading": "O que oferecemos",
+    "value": [
+      {
+        "title": "Certificação Anthropic sem custo",
+        "body": "Acompanhamos você na trilha oficial de aprendizado e cobrimos o necessário para você prestar o exame e obter a certificação."
+      },
+      {
+        "title": "Projetos reais com clientes",
+        "body": "Ao se certificar, você entra no nosso pool de freelancers para projetos pagos com clientes no Brasil, Argentina e Paraguai."
+      },
+      {
+        "title": "Mentoria e comunidade",
+        "body": "Sessões semanais em grupo, code reviews e um Slack interno com consultores sênior para tirar dúvidas."
+      },
+      {
+        "title": "Plano claro de 4 a 8 semanas",
+        "body": "Material, práticas e prazos. Não é um curso aberto que ninguém termina, é uma trilha guiada até a certificação."
+      }
+    ],
+    "expectHeading": "O que esperamos de você",
+    "expect": [
+      "Experiência prévia em desenvolvimento, dados ou consultoria técnica (não precisa ser sênior).",
+      "Inglês técnico de leitura, o material da Anthropic está em inglês.",
+      "Compromisso de 6 a 10 horas semanais durante o período de certificação.",
+      "Disponibilidade para pegar projetos como freelancer depois de certificado, sem exclusividade."
+    ],
+    "whyHeading": "Por que é uma oportunidade real",
+    "why": "O mercado de consultoria em IA está pagando valores que antes não se viam na região, e a barreira principal para entrar é a certificação. A gente cobre essa barreira: pagamos a sua certificação Anthropic, oferecemos mentoria com consultores sênior e, depois de certificado, você entra direto no nosso pool de freelancers com fluxo real de projetos pagos, em moeda forte, com clientes internacionais. Não é mais um curso para o seu currículo. É uma entrada concreta para um mercado em expansão, sem precisar sair do seu país.",
+    "stepsHeading": "Como funciona",
+    "steps": [
+      {
+        "title": "1. Você se candidata",
+        "body": "Preenche o formulário abaixo com seu perfil e o porquê do interesse. Leva 5 minutos."
+      },
+      {
+        "title": "2. Conversamos",
+        "body": "Se o seu perfil encaixar, marcamos uma conversa de 30 minutos para se conhecer e tirar dúvidas."
+      },
+      {
+        "title": "3. Plano de estudo",
+        "body": "Você começa a trilha guiada de 4 a 8 semanas com material, mentoria e prazos."
+      },
+      {
+        "title": "4. Certificação e projetos",
+        "body": "Ao se certificar, você entra no pool de freelancers da Timewise Labs e começamos a te atribuir projetos pagos."
+      }
+    ],
+    "applyHeading": "Candidate-se ao programa",
+    "applySubheading": "10 vagas. Revisamos candidaturas semanalmente. Respondemos a todos.",
+    "form": {
+      "name": "Nome completo",
+      "email": "Email",
+      "country": "País (Brasil, Argentina, Paraguai ou outro)",
+      "background": "Conte seu background (cargo atual, anos de experiência, áreas)",
+      "linkedin": "LinkedIn ou GitHub (opcional)",
+      "motivation": "Por que você quer fazer parte do programa?",
+      "submit": "Enviar candidatura",
+      "submitting": "Enviando...",
+      "success": "Candidatura recebida. Entraremos em contato nos próximos dias.",
+      "error": "Algo deu errado. Tente novamente ou escreva para hola@timewiselabs.io."
+    }
+  },
+  "footer": {
+    "tagline": "Consultoria de dados e IA em Assunção, atendendo empresas em toda a América Latina.",
+    "navHeading": "Navegação",
+    "legalHeading": "Legal",
+    "contactHeading": "Contato",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copyright": "© {year} Timewise Labs E.A.S. Unipersonal. Todos os direitos reservados."
+  }
+}

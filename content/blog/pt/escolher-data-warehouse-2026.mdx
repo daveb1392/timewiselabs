@@ -1,0 +1,41 @@
+---
+title: "Como escolher seu primeiro data warehouse em 2026 (sem estourar o orçamento)"
+description: "BigQuery, Snowflake ou Postgres analítico: um guia curto e opinativo para empresas na América Latina que estão escolhendo seu primeiro warehouse sério."
+date: "2026-05-20"
+author: "Timewise Labs"
+tags: ["dados", "warehouse"]
+---
+
+A pergunta sempre chega num momento. O time de dados cresceu, os relatórios em Excel já não dão conta, alguém menciona "lake", outro menciona "lakehouse", e de repente é preciso escolher um data warehouse. A resposta curta: na América Latina, em 2026, existem três caminhos razoáveis.
+
+## As três opções que importam
+
+**BigQuery** segue sendo a opção mais simples para começar. Você paga por consumo, não há infraestrutura para manter, e o ecossistema de ferramentas (Looker, dbt, Fivetran, tudo) suporta nativamente. Para uma empresa que está começando com dados sérios, é quase sempre a resposta certa.
+
+**Snowflake** brilha quando você já tem volume real, times grandes e necessidade de isolar workloads. A separação entre compute e storage permite controlar custos de forma mais granular, e o suporte para data sharing entre contas é genuinamente útil quando você vende dados ou trabalha com parceiros.
+
+**Postgres analítico** (TimescaleDB, Crunchy Bridge, Neon em modo analítico) é a opção que muita gente esquece e que para muitas empresas da América Latina é o certo. Se o seu volume está abaixo de 100 GB, você já tem um time de devs confortável com Postgres, e não precisa do ecossistema de um warehouse proprietário, o Postgres analítico custa uma fração e te dá quase tudo o que você precisa.
+
+## Como decidir
+
+Três perguntas, em ordem:
+
+1. **Quanto você vai armazenar?** Abaixo de 1 TB, Postgres analítico atende para quase tudo. Entre 1 TB e 50 TB, BigQuery é o caminho mais eficiente. Acima de 50 TB, Snowflake começa a fazer sentido se você precisa separar workloads.
+
+2. **Quais ferramentas você vai conectar?** Se vai usar Looker, BigQuery te poupa fricção. Se vai usar Omni ou um BI open source, os três funcionam. Se o seu stack é majoritariamente Postgres-based, manter consistência tem valor.
+
+3. **Como é o seu time?** Se o seu time vem do Postgres, não o obrigue a aprender SQL dialect novo sem razão. Se o seu time já tem experiência com BigQuery ou Snowflake, jogue nessa força.
+
+## O erro mais comum que a gente vê
+
+Empresas que escolhem Snowflake por status, sem ter o volume nem a necessidade. Acabam pagando 5x o custo do BigQuery sem usar nenhuma das features que justificam essa escolha. Se você está escolhendo entre BigQuery e Snowflake e a diferença parece marketing, provavelmente BigQuery é a resposta certa para a sua fase.
+
+## Custo real na América Latina
+
+Uma coisa que muda bastante na região: o custo de egress de dados para o seu BI. Se o seu BI vive em outra nuvem que o seu warehouse, você vai pagar transferência. Uma das razões pelas quais Looker + BigQuery encaixa tão bem é que vivem na mesma rede. Tenha isso em conta se está escolhendo combinação de warehouse + BI.
+
+## O que fazer hoje
+
+Se ainda não tem warehouse, comece com Postgres analítico ou BigQuery, dependendo do seu time. Não complique. A migração entre warehouses, embora dê trabalho, é factível e não é o que decide o sucesso do seu projeto de dados. O que decide o sucesso é a disciplina na modelagem e na documentação, não a marca do warehouse.
+
+Se quer que a gente revise o seu caso específico, [vamos conversar](/pt/contact). Em 30 minutos te damos uma recomendação honesta baseada no seu volume, time e stack atual.
