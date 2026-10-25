@@ -17,3 +17,9 @@ export const NAV_HREFS: Record<(typeof NAV_KEYS)[number], string> = {
   about: "/about",
   contact: "/contact",
 };
+
+export const SERVICES = [
+  { key: "dataAnalytics", href: "/services/data-analytics" },
+  { key: "aiConsulting", href: "/services/ai-consulting" },
+  { key: "aiTrainingData", href: "/services/ai-training-data" },
+] as const;

@@ -3,6 +3,7 @@ import { setRequestLocale } from "next-intl/server";
 import { Hero } from "@/components/sections/Hero";
 import { TrustBar } from "@/components/sections/TrustBar";
 import { ServicesGrid } from "@/components/sections/ServicesGrid";
+import { AiTrainingData } from "@/components/sections/AiTrainingData";
 import { Process } from "@/components/sections/Process";
 import { WhyUs } from "@/components/sections/WhyUs";
 import { CaseStudies } from "@/components/sections/CaseStudies";
@@ -22,6 +23,7 @@ export default async function HomePage({
       <Hero />
       <TrustBar />
       <ServicesGrid />
+      <AiTrainingData />
       <Process />
       <WhyUs />
       <CaseStudies />

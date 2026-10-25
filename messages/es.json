@@ -31,7 +31,7 @@
   },
   "services": {
     "sectionTitle": "Lo que hacemos",
-    "sectionSubtitle": "Dos áreas, un mismo enfoque: foco, claridad y entregables que se usan.",
+    "sectionSubtitle": "Tres áreas, un mismo enfoque: foco, claridad y entregables que se usan.",
     "viewAll": "Ver todos los servicios",
     "dataAnalytics": {
       "title": "Analítica de datos",
@@ -52,6 +52,17 @@
         "Prototipos con LLMs y agentes",
         "Integración con tu stack actual",
         "Habilitación de tu equipo interno"
+      ],
+      "cta": "Conocer el servicio"
+    },
+    "aiTrainingData": {
+      "title": "Datos para IA",
+      "summary": "Ordenamos, anonimizamos y vendemos los datos de tu empresa a laboratorios de IA. Empieza con un diagnóstico gratuito.",
+      "bullets": [
+        "Diagnóstico gratuito de tus datos",
+        "Limpieza, orden y anonimización",
+        "Venta a laboratorios de IA con tu aprobación",
+        "Datasets a medida, cotizados aparte"
       ],
       "cta": "Conocer el servicio"
     }
@@ -383,8 +394,173 @@
       "error": "Algo salió mal. Por favor intenta de nuevo o escríbenos a hola@timewiselabs.io."
     }
   },
+  "aiTrainingData": {
+    "eyebrow": "Datos para IA",
+    "title": "Los datos de tu empresa pueden tener comprador.",
+    "body": "Empresas de agro, logística y otros sectores tienen años de registros repartidos en planillas y sistemas. Los ordenamos, quitamos la información personal y los vendemos a laboratorios de IA en tu nombre.",
+    "cta": "Pedir un diagnóstico gratuito",
+    "steps": [
+      {
+        "title": "Diagnóstico",
+        "body": "Vemos qué datos tienes y si hay compradores posibles. Es gratis."
+      },
+      {
+        "title": "Preparación",
+        "body": "Ordenamos, limpiamos y anonimizamos. Los datos personales quedan afuera."
+      },
+      {
+        "title": "Venta",
+        "body": "Negociamos con laboratorios de IA. Nada se vende sin tu acuerdo por escrito."
+      }
+    ]
+  },
+  "aiTrainingDataPage": {
+    "metaTitle": "Vender los datos de tu empresa a laboratorios de IA",
+    "metaDescription": "Monetización de datos para empresas de LATAM. Ordenamos, anonimizamos y vendemos los datos de tu empresa a laboratorios de IA. Diagnóstico gratuito.",
+    "eyebrow": "Datos para IA",
+    "title": "Los datos de tu empresa pueden venderse a laboratorios de IA.",
+    "intro": "Los laboratorios de IA compran datos reales de trabajo para entrenar y evaluar modelos. Muchas empresas de agro, logística y servicios tienen años de esos datos, repartidos en planillas, ERPs, sistemas de campo y correos. Nuestro equipo en Paraguay va a tu empresa, ordena los datos, quita la información personal y los vende en tu nombre.",
+    "ctaPrimary": "Pedir un diagnóstico gratuito",
+    "ctaSecondary": "Ver cómo funciona",
+    "sectorsHeading": "Qué datos pueden tener valor",
+    "sectorsIntro": "Cada empresa es distinta. Estos son ejemplos de lo que solemos encontrar.",
+    "sectors": [
+      {
+        "title": "Agro",
+        "body": "Rindes por lote, aplicaciones de insumos, registros de clima y maquinaria, acopio y calidad de granos."
+      },
+      {
+        "title": "Logística",
+        "body": "Órdenes, rutas, tiempos de entrega, incidencias, inventario y documentos de despacho."
+      },
+      {
+        "title": "Operaciones y atención",
+        "body": "Tickets, correos con clientes y proveedores, manuales internos y procedimientos."
+      },
+      {
+        "title": "Sistemas internos",
+        "body": "Exportaciones del ERP, planillas históricas, código y documentación técnica."
+      }
+    ],
+    "sectorsNote": "La demanda de datos de empresas latinoamericanas todavía es nueva. Parte del diagnóstico es consultar a compradores qué buscan antes de que inviertas en nada.",
+    "capabilitiesHeading": "Qué hacemos",
+    "capabilities": [
+      {
+        "title": "Inventario y diagnóstico",
+        "body": "Listamos qué datos tienes, dónde están y cuánta historia hay. Te decimos qué partes buscan los compradores y cuáles no."
+      },
+      {
+        "title": "Revisión de derechos",
+        "body": "Con tu asesor legal, confirmamos qué puedes vender. Los datos de clientes, los legajos del personal y lo que tus contratos restringen quedan afuera."
+      },
+      {
+        "title": "Orden y limpieza",
+        "body": "Unificamos fuentes, corregimos formatos, quitamos duplicados y dejamos todo en una estructura que un comprador pueda usar."
+      },
+      {
+        "title": "Anonimización",
+        "body": "Quitamos o reemplazamos nombres, números de documento, teléfonos, correos, direcciones y cualquier dato que identifique a una persona. Después probamos que nadie pueda ser reidentificado."
+      },
+      {
+        "title": "Documentación",
+        "body": "Una ficha del dataset, un informe de anonimización y el origen de cada archivo. Es lo que piden los compradores para evaluar una licencia."
+      },
+      {
+        "title": "Venta",
+        "body": "Presentamos los datos a laboratorios de IA, proveedores de datos y marketplaces. Negociamos precio y condiciones de la licencia, y tú apruebas cada oferta."
+      }
+    ],
+    "stepsHeading": "Cómo funciona",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Diagnóstico gratuito",
+        "body": "Una llamada o una visita. Nos cuentas qué sistemas usas y cuánta historia tienes. Te decimos si vale la pena intentar una venta."
+      },
+      {
+        "number": "02",
+        "title": "Preparamos los datos",
+        "body": "Ordenamos, limpiamos, anonimizamos y documentamos. Cuando se puede, trabajamos dentro de tus propios sistemas."
+      },
+      {
+        "number": "03",
+        "title": "Vendemos en tu nombre",
+        "body": "Buscamos compradores, negociamos y te presentamos cada oferta. La decisión final es tuya."
+      },
+      {
+        "number": "04",
+        "title": "Datasets a medida",
+        "body": "Si un comprador pide algo específico, lo armamos y lo cotizamos aparte."
+      }
+    ],
+    "pricingHeading": "Cómo cobramos",
+    "pricing": [
+      {
+        "name": "Diagnóstico",
+        "price": "Gratis",
+        "detail": "Sin compromiso. Si no vemos compradores posibles para tus datos, te lo decimos."
+      },
+      {
+        "name": "Preparación y venta",
+        "price": "Tarifa fija + comisión de éxito",
+        "detail": "La tarifa fija cubre la preparación y se cotiza después del diagnóstico. La comisión es un porcentaje del precio de venta: si no hay venta, no hay comisión."
+      },
+      {
+        "name": "Datasets a medida",
+        "price": "Cotización por proyecto",
+        "detail": "Conjuntos de datos armados según lo que pide un laboratorio o comprador."
+      }
+    ],
+    "promisesHeading": "Lo que no hacemos",
+    "promises": [
+      "No garantizamos que haya comprador ni un precio determinado.",
+      "No vendemos nada sin tu acuerdo por escrito.",
+      "No vendemos datos personales: se quitan o se anonimizan antes.",
+      "No guardamos copias de tus datos ni los revendemos."
+    ],
+    "faqHeading": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "question": "¿Qué datos compran los laboratorios de IA?",
+        "answer": "Registros de trabajo real que no están en internet: conversaciones de equipo, correos, tickets, documentos, planillas y exportaciones de sistemas. Los usan para entrenar modelos y para probar si resuelven tareas reales de una empresa."
+      },
+      {
+        "question": "¿Cuánto valen los datos de mi empresa?",
+        "answer": "Depende del volumen, del sector, de qué tan únicos son y de si la licencia es exclusiva. No damos cifras antes de ver los datos. En el diagnóstico te damos una estimación realista, o te decimos que no vemos comprador."
+      },
+      {
+        "question": "¿Cómo protegen la información personal?",
+        "answer": "Reemplazamos nombres, documentos, teléfonos, correos y direcciones por marcadores, generalizamos detalles como fechas exactas o ubicaciones pequeñas, y dejamos afuera los datos de clientes y de recursos humanos. Después probamos que no se pueda identificar a nadie y lo documentamos en un informe para el comprador."
+      },
+      {
+        "question": "¿Es legal vender los datos de mi empresa?",
+        "answer": "Muchas veces sí, pero depende de tus contratos, de tus avisos de privacidad y de las leyes de cada país. En Paraguay, la Ley 7593/2025 de protección de datos personales entra en plena vigencia hacia fines de 2027. En Brasil rige la LGPD. Por eso los datos personales se quitan o se anonimizan antes de cualquier venta, y revisamos cada caso con tu asesor legal. Esta página no es asesoramiento legal."
+      },
+      {
+        "question": "¿Qué pasa con nuestros empleados y clientes?",
+        "answer": "Los datos de clientes y los legajos del personal no se venden. Recomendamos avisar al equipo antes de empezar y dejar afuera los mensajes privados."
+      },
+      {
+        "question": "¿Quién compra los datos y qué control tenemos?",
+        "answer": "Laboratorios de IA, los proveedores que les venden datos y algunos marketplaces. Tú apruebas cada comprador y las condiciones de la licencia: para qué se pueden usar los datos, por cuánto tiempo y cuándo deben borrarse."
+      },
+      {
+        "question": "¿Tienen que venir a nuestra empresa?",
+        "answer": "Si ayuda, sí. Nuestro equipo está en Paraguay y puede trabajar en tus oficinas o en remoto, según dónde estén los sistemas. Con empresas de otros países trabajamos en remoto y viajamos cuando hace falta."
+      },
+      {
+        "question": "¿Se quedan con una copia de los datos?",
+        "answer": "No. Cuando se puede, procesamos los datos dentro de tus propios sistemas. Lo que manejamos se borra al cerrar la venta y no lo revendemos."
+      }
+    ],
+    "ctaHeading": "Empieza con un diagnóstico gratuito",
+    "ctaBody": "Cuéntanos qué sistemas usas y cuánta historia tienes. Te respondemos con una evaluación honesta, aunque sea que no vale la pena.",
+    "ctaButton": "Escribirnos",
+    "serviceName": "Venta de datos de empresa para IA"
+  },
   "footer": {
     "tagline": "Consultoría de datos e IA en Asunción, trabajando con empresas en toda LATAM.",
+    "servicesHeading": "Servicios",
     "navHeading": "Navegación",
     "legalHeading": "Legal",
     "contactHeading": "Contacto",

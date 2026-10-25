@@ -2,13 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { ArrowRight } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
-
-type ServiceKey = "dataAnalytics" | "aiConsulting";
-
-const SERVICES: { key: ServiceKey; href: string }[] = [
-  { key: "dataAnalytics", href: "/services/data-analytics" },
-  { key: "aiConsulting", href: "/services/ai-consulting" },
-];
+import { SERVICES } from "@/lib/constants";
 
 export async function ServicesGrid() {
   const t = await getTranslations("services");
@@ -18,7 +12,7 @@ export async function ServicesGrid() {
       <div className="mx-auto max-w-[1200px] px-6 py-20">
         <h2 className="font-display text-3xl text-navy md:text-4xl">{t("sectionTitle")}</h2>
         <p className="mt-3 max-w-2xl text-text-mid">{t("sectionSubtitle")}</p>
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
+        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map(({ key, href }) => {
             const bullets = t.raw(`${key}.bullets`) as string[];
             return (
