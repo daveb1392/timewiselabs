@@ -1,0 +1,73 @@
+---
+title: "Agente de IA ou automação: como escolher para um processo da sua empresa"
+description: "Compare um fluxo fixo, uma etapa assistida por IA e um agente usando um caso de suporte, possíveis falhas e critérios práticos de decisão."
+date: "2026-09-15"
+author: "Timewise Labs"
+tags: ["ia", "agentes", "automação"]
+translations:
+  en: "https://dreamhatchlabs.com/blog/ai-agent-vs-workflow"
+  es: "https://timewiselabs.io/es/blog/ai-agent-vs-workflow"
+  pt-BR: "https://timewiselabs.io/pt/blog/ai-agent-vs-workflow"
+---
+
+Escolha um fluxo automatizado quando a sequência válida de etapas já é conhecida. Considere um agente de IA quando o sistema precisa decidir a próxima ação a partir das evidências que encontra. Muitos processos funcionam com um fluxo fixo e uma única etapa assistida por IA, como extrair campos ou redigir uma resposta.
+
+A autonomia acrescenta caminhos que precisam ser testados e mantidos. Ela faz sentido quando resolve uma dificuldade que uma arquitetura mais simples não trata bem.
+
+## Três desenhos para a mesma solicitação
+
+Um cliente escreve: “Meu pedido chegou danificado, vocês podem ajudar?”. O sistema precisa identificar o pedido, analisar a solicitação, consultar a política e preparar uma solução.
+
+### Um fluxo fixo
+
+Um formulário coleta o número do pedido e o tipo de dano. A aplicação verifica o cliente, consulta o pedido, aplica regras de elegibilidade e encaminha exceções a uma pessoa.
+
+É adequado quando os dados são estruturados e a política pode ser expressa por condições explícitas. Não é necessário que um modelo decida se deve consultar o pedido antes de avaliá-lo.
+
+### Um fluxo com uma etapa de IA
+
+Os clientes enviam mensagens livres. Um modelo extrai uma possível referência de pedido e uma categoria. O código valida esses campos, verifica a identidade e executa as regras. O modelo redige uma resposta para revisão.
+
+A IA interpreta a linguagem e a aplicação controla o processo. Se faltar informação, o sistema pede esclarecimento em vez de inventar um número de pedido.
+
+### Um agente
+
+Alguns casos exigem investigar vários sistemas. O agente pode consultar eventos de entrega, pedir informação adicional, buscar a política aplicável e escolher outra ferramenta conforme o que descobrir.
+
+Essa flexibilidade pode ajudar, mas exige ferramentas delimitadas, permissões, condições de parada e encaminhamento. O [guia de arquitetura da Anthropic](https://www.anthropic.com/engineering/building-effective-agents) distingue de forma semelhante fluxos predefinidos e agentes que dirigem o uso de ferramentas. Avalie o funcionamento real, além do nome do produto.
+
+## Perguntas para escolher
+
+| Pergunta | O que indica |
+| --- | --- |
+| As etapas são previsíveis? | Comece com um fluxo explícito |
+| A dificuldade principal é entender texto? | Avalie uma etapa de extração ou classificação |
+| As ações mudam conforme as descobertas? | Considere um agente com escopo limitado |
+| É possível verificar o resultado separadamente? | Defina testes de aceitação |
+| As ferramentas podem usar permissões restritas? | Teste esses limites antes do lançamento |
+
+Meça solicitações concluídas, tempo, correções e custo por resultado aceito. “Usa IA” não é um resultado de negócio.
+
+## A falha: uma ação acontece duas vezes
+
+O agente solicita uma substituição. A ferramenta deixa de responder depois que o sistema aceitou a operação. O agente interpreta o silêncio como falha e tenta novamente: agora existem duas substituições.
+
+Não é principalmente um problema de instruções. O serviço precisa de idempotência: solicitações repetidas com o mesmo identificador de operação devem corresponder a uma única ação. Também é necessário consultar o status antes de repetir uma operação incerta.
+
+Um fluxo fixo pode sofrer o mesmo problema. Acrescentar um modelo não elimina os requisitos normais de uma integração.
+
+## Separe recomendação de permissão
+
+Um agente pode recomendar um reembolso sem estar autorizado a executá-lo. Seu nível de confiança não é autorização. O código deve aplicar elegibilidade, limites e revisão a partir da identidade autenticada.
+
+Para uma primeira implementação, pode ser útil atribuir ao sistema a coleta de evidências e a proposta da próxima etapa. Amplie as ações quando os casos de falha correspondentes estiverem testados. Mesmo uma tarefa interna pode ter consequências importantes.
+
+## Compare antes de se comprometer
+
+Selecione solicitações históricas representativas que você tenha permissão para usar. Inclua casos simples, dados ausentes, registros contraditórios, indisponibilidade de ferramentas e pedidos fora do escopo.
+
+Teste o desenho mais simples e o agente nos mesmos casos. Compare conclusão, ações incorretas, revisão humana, latência e custo operacional. Um agente que resolve mais variações pode justificar a complexidade; um que apenas adiciona etapas talvez não.
+
+Continue com [por que agentes falham em produção](/pt/blog/ai-agents-production) e [como calcular o custo de implementação](/pt/blog/ai-agent-cost). [Vamos conversar sobre o processo que você quer automatizar](/pt/services/ai-consulting).
+
+*Adaptado do [artigo da Dream Hatch Labs](https://dreamhatchlabs.com/blog/ai-agent-vs-workflow).*

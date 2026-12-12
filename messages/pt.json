@@ -8,13 +8,14 @@
   "nav": {
     "home": "Início",
     "services": "Serviços",
-    "caseStudies": "Casos",
+    "caseStudies": "Casos de uso",
     "blog": "Blog",
     "about": "Quem somos",
     "contact": "Contato",
     "bookCall": "Agendar conversa",
     "menu": "Menu",
-    "products": "Produtos"
+    "products": "Produtos",
+    "projects": "Projetos"
   },
   "languageSwitcher": {
     "label": "Idioma",
@@ -23,12 +24,12 @@
   },
   "hero": {
     "eyebrow": "Assunção, Paraguai",
-    "title": "IA e produtos",
-    "line": "digitais para a",
+    "title": "IA e software",
+    "line": "para empresas da",
     "region": "América Latina.",
-    "subtitle": "Integramos IA aos processos da sua empresa e desenvolvemos produtos digitais, do primeiro protótipo ao lançamento.",
+    "subtitle": "Criamos agentes de IA, produtos digitais e plataformas de dados para empresas da região.",
     "ctaPrimary": "Vamos conversar",
-    "ctaSecondary": "Ver produtos"
+    "ctaSecondary": "Ver projetos"
   },
   "trustBar": {
     "label": "Trabalhamos com o stack moderno de dados e IA",
@@ -114,8 +115,8 @@
     ]
   },
   "ctaBanner": {
-    "title": "Pronto para começar?",
-    "subtitle": "Uma conversa de 30 minutos para entender o seu contexto e ver se faz sentido trabalharmos juntos.",
+    "title": "Vamos conversar sobre seu projeto",
+    "subtitle": "Em 30 minutos, analisamos sua ideia e definimos o que testar primeiro.",
     "cta": "Agendar conversa"
   },
   "servicesPage": {
@@ -176,7 +177,7 @@
   },
   "aboutPage": {
     "title": "Quem somos",
-    "lead": "Somos a equipe da Timewise Labs. De Assunção, implementamos IA para empresas da América Latina e criamos produtos próprios como Asukeai e FarmaPulso.",
+    "lead": "Somos David e Mario. De Assunção, trabalhamos diretamente com sua equipe, dos primeiros testes ao lançamento.",
     "paragraphs": [
       "No Paraguai, criamos o Asukeai para ajudar as pessoas a encontrar eventos perto de casa. Com o FarmaPulso, partimos de outra pergunta do dia a dia. Em qual farmácia vale a pena comprar um medicamento e como o preço mudou?",
       "Quando trabalhamos com a sua empresa, começamos do mesmo jeito. Conversamos com quem executa a tarefa, observamos onde a equipe perde tempo e testamos uma solução com exemplos reais. Depois, integramos a solução às ferramentas da equipe e ensinamos como mantê-la."
@@ -281,30 +282,87 @@
     ]
   },
   "caseStudies": {
-    "sectionTitle": "Tipos de projetos que fazemos",
-    "sectionSubtitle": "Não publicamos cases fechados de clientes por confidencialidade. Estes são os arquétipos de trabalho que mais entregamos.",
-    "viewAll": "Ver todos os arquétipos",
+    "sectionTitle": "Projetos por área",
+    "sectionSubtitle": "Escolha uma tarefa que você quer melhorar.",
+    "viewAll": "Ver os 12 casos de uso",
     "items": [
       {
-        "tag": "Modernização de plataforma",
-        "title": "Substituir reporting legado por um stack moderno",
-        "body": "Casos típicos: times que fecham o mês com SQL Server, Excel e planilhas coladas. Desenhamos um warehouse, modelamos em dbt, publicamos dashboards e deixamos o time em condições de operar sem nós."
+        "group": "ai",
+        "tag": "Agentes de IA",
+        "title": "Pedidos por e-mail",
+        "body": "O agente extrai quantidades e códigos de cada e-mail, confere o estoque e deixa a resposta pronta para aprovação."
       },
       {
-        "tag": "Migração de BI",
-        "title": "Sair do Looker (ou entrar) sem quebrar o negócio",
-        "body": "Mapeamento dos modelos existentes, migração para Omni ou outra ferramenta, validação em paralelo e rollout por domínios. O objetivo é não perder um único relatório crítico no caminho."
+        "group": "ai",
+        "tag": "Agentes de IA",
+        "title": "Cobrança de faturas",
+        "body": "Cruza faturas vencidas com pagamentos recebidos e prepara lembretes personalizados. Se houver uma contestação em aberto, encaminha o caso para a equipe."
       },
       {
-        "tag": "IA aplicada",
-        "title": "Primeiro agente de IA em operações",
-        "body": "Identificamos um caso de uso com retorno claro (suporte por email, classificação de documentos, assistente interno) e o levamos à produção integrado aos seus sistemas. Começamos por back-office, não por frente ao cliente."
+        "group": "ai",
+        "tag": "Agentes de IA",
+        "title": "Vendas pelo WhatsApp",
+        "body": "Identifica o que cada contato procura, registra a oportunidade no CRM e envia ao vendedor da região um resumo da conversa."
+      },
+      {
+        "group": "ai",
+        "tag": "Agentes de IA",
+        "title": "Atendimento bilíngue",
+        "body": "Sugere uma resposta em português ou espanhol e indica a política da empresa que a fundamenta. Se faltar informação, pede ajuda à equipe."
+      },
+      {
+        "group": "product",
+        "tag": "Produtos digitais",
+        "title": "Portal de clientes",
+        "body": "Seus clientes consultam preços, fazem cotações e acompanham pedidos sem ligar para a equipe de vendas."
+      },
+      {
+        "group": "product",
+        "tag": "Produtos digitais",
+        "title": "Cotações para distribuidores",
+        "body": "O vendedor escolhe produtos e quantidades no celular. O app aplica descontos por volume e gera uma proposta em reais ou dólares."
+      },
+      {
+        "group": "product",
+        "tag": "Produtos digitais",
+        "title": "Reservas e agendamentos",
+        "body": "O cliente escolhe uma unidade e um horário disponível. Pode confirmar ou alterar a reserva pelo lembrete que recebe no WhatsApp."
+      },
+      {
+        "group": "product",
+        "tag": "Produtos digitais",
+        "title": "App para equipes em campo",
+        "body": "Os técnicos registram visitas, fotos e assinaturas mesmo sem internet. Quando o sinal volta, o app atualiza a ordem de serviço."
+      },
+      {
+        "group": "data",
+        "tag": "Plataformas de dados",
+        "title": "Margem por filial",
+        "body": "Cruze vendas, custos e descontos para descobrir quais produtos dão mais margem em cada ponto de venda."
+      },
+      {
+        "group": "data",
+        "tag": "Plataformas de dados",
+        "title": "Fechamento sem planilhas",
+        "body": "Conectamos o ERP e a loja virtual ao BigQuery. Os testes no dbt apontam divergências antes da publicação do relatório mensal."
+      },
+      {
+        "group": "data",
+        "tag": "Plataformas de dados",
+        "title": "Migração do Looker para o Omni",
+        "body": "Migramos métricas e permissões por área. Comparamos os relatórios nas duas ferramentas antes de desativar cada painel antigo."
+      },
+      {
+        "group": "data",
+        "tag": "Plataformas de dados",
+        "title": "Gastos com a nuvem",
+        "body": "Identifique as consultas mais caras do BigQuery e quem as executa. Configuramos alertas quando uma equipe se aproxima do limite do orçamento."
       }
     ]
   },
   "caseStudiesPage": {
-    "title": "Tipos de projetos que fazemos",
-    "subtitle": "Não publicamos cases fechados de clientes por confidencialidade. Estes são os arquétipos de trabalho que mais entregamos em projetos na América Latina."
+    "title": "Casos de uso para sua empresa",
+    "subtitle": "Veja como aplicar IA, software e dados às tarefas de vendas, finanças e operações."
   },
   "resources": {
     "sectionTitle": "Recursos",
@@ -598,9 +656,22 @@
     "copyright": "© {year} Timewise Labs E.A.S. Unipersonal. Todos os direitos reservados."
   },
   "products": {
-    "label": "Nossos produtos",
-    "title": "Feitos no Paraguai",
-    "events": "Um guia para descobrir shows, oficinas e outros eventos no Paraguai. Pergunte ao assistente de IA o que fazer neste fim de semana.",
-    "prices": "Um comparador de preços de farmácias paraguaias. Busque um medicamento, consulte o histórico de preços e receba alertas quando o preço cair."
+    "label": "Produtos próprios",
+    "title": "O que criamos no Paraguai",
+    "events": "Encontre shows, oficinas e programas para o fim de semana com um assistente de IA.",
+    "prices": "Compare preços de medicamentos entre farmácias e receba um alerta quando os preços caírem."
+  },
+  "projects": {
+    "title": "Nossos projetos",
+    "all": "Todos os serviços",
+    "ai": {
+      "title": "Agentes de IA"
+    },
+    "product": {
+      "title": "Produtos digitais"
+    },
+    "data": {
+      "title": "Plataformas de dados"
+    }
   }
 }

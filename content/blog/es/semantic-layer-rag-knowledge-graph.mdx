@@ -1,0 +1,66 @@
+---
+title: "Capa semántica, RAG y grafos de conocimiento: qué necesita la IA de tu empresa"
+description: "Compará métricas gobernadas, recuperación de documentos y relaciones entre entidades para elegir la arquitectura de IA adecuada a tus preguntas."
+date: "2026-10-06"
+author: "Timewise Labs"
+tags: ["ia", "datos", "capa-semántica", "rag"]
+translations:
+  en: "https://labs4change.com/blog/semantic-layer-vs-rag-knowledge-graph"
+  es: "https://timewiselabs.io/es/blog/semantic-layer-rag-knowledge-graph"
+  pt-BR: "https://timewiselabs.io/pt/blog/semantic-layer-rag-knowledge-graph"
+---
+
+Una capa semántica define métricas de negocio y formas válidas de consultarlas. RAG, o generación aumentada por recuperación, aporta información recuperada al modelo antes de responder. Un grafo de conocimiento representa entidades y sus relaciones. Resuelven necesidades diferentes y pueden trabajar juntos.
+
+La elección empieza por la pregunta. Encontrar una política, calcular una tasa de retención y rastrear una dependencia entre proveedores requieren evidencia distinta.
+
+## Compará el trabajo que hay que resolver
+
+| Pregunta | Punto de partida útil | Qué verificar |
+| --- | --- | --- |
+| ¿Cuál es la política de reemplazos? | Recuperar documentos vigentes | Versión, aplicabilidad y fragmento de respaldo |
+| ¿Cuáles fueron las ventas netas por país? | Consultar una métrica aprobada | Definición, fechas, permisos y cálculo |
+| ¿Qué productos dependen de este proveedor? | Consultar relaciones explícitas | Identidad, cobertura y actualización |
+| ¿Qué clientes afectados califican para compensación? | Combinar los sistemas correspondientes | Identidades consistentes y política correcta |
+
+No son capacidades exclusivas. Se pueden recuperar registros estructurados, un grafo puede contener definiciones y un modelo semántico también describe relaciones. No toda pregunta sobre conexiones necesita una base de datos de grafos separada.
+
+## Cuándo ayuda RAG y cuándo falla
+
+Una aplicación de RAG documental encuentra pasajes relevantes y los aporta como evidencia. La [introducción de AWS a RAG](https://aws.amazon.com/what-is/retrieval-augmented-generation/) describe ese patrón.
+
+Para un pedido dañado, recuperar la política aplicable y citar su sección es útil. Recuperar una versión vieja puede generar una respuesta respaldada por el documento equivocado. Guardá fechas de vigencia, responsable y permisos antes de entregar los pasajes al modelo.
+
+Si la pregunta pide ventas totales de 80.000 pedidos, recuperar unos pocos registros parecidos no reemplaza una agregación. Usá una consulta que cubra toda la población definida. La recuperación puede encontrar la documentación de la métrica, pero no debe sustituir silenciosamente su cálculo.
+
+## Cuándo ayuda una capa semántica
+
+Permite reutilizar cálculos y distinguir, por ejemplo, mercadería pagada de valor bruto de pedidos. Define cómo relacionar países, clientes y fechas con cada métrica.
+
+No resuelve un desacuerdo entre comercial y finanzas sobre qué significa «cuenta activa». Hay que acordar una definición o mantener dos métricas con nombres claros. Tampoco recupera datos faltantes.
+
+Empezá con [una métrica pequeña y probada](/es/blog/build-semantic-layer-ai). El objetivo es explicitar el cálculo y su alcance, no etiquetar columnas y asumir que la IA ya entiende el negocio.
+
+## Cuándo ayuda un grafo de conocimiento
+
+Es útil cuando las relaciones son centrales: propiedad de proveedores, dependencias de productos o identificadores distintos que representan la misma empresa. La [introducción de Neo4j](https://neo4j.com/docs/getting-started/graph-database/) explica la representación con nodos y relaciones.
+
+Ante un incidente, se puede recorrer proveedor → componente → producto → cliente. El resultado depende de la cobertura del grafo. Una relación ausente no demuestra que un cliente no esté afectado. Distinguí «no conocemos una conexión» de «confirmamos que no hay dependencia».
+
+La recuperación sobre grafos también puede formar parte de RAG. Tener un grafo no implementa automáticamente resolución de identidades, definiciones correctas ni permisos.
+
+## Cómo combinar las piezas
+
+Considerá: «¿Qué clientes afectó la interrupción del proveedor y cuánto compraron el trimestre pasado?».
+
+Identificá proveedor y productos afectados mediante relaciones mantenidas. Resolvé sus clientes con identificadores verificados. Consultá compras mediante la métrica aprobada. Recuperá el registro del incidente para fechas y limitaciones. La lista de clientes, los números y el relato deben tener evidencia identificable.
+
+Aplicá permisos durante todo el recorrido. No recuperes documentos restringidos esperando que el modelo los omita al final.
+
+## Elegí una primera implementación acotada
+
+Empezá con documentos para políticas, métricas para reportes numéricos o relaciones explícitas para dependencias. Una tabla relacional puede alcanzar para un mapa sencillo.
+
+Probá una pregunta real de punta a punta antes de incorporar otra plataforma. Separá errores de recuperación, cálculo, cobertura de relaciones y explicación. [Timewise Labs puede ayudarte a diseñar la arquitectura](/es/services/data-analytics) según las preguntas que tu empresa necesita responder.
+
+*Adaptado del [artículo de Labs4Change](https://labs4change.com/blog/semantic-layer-vs-rag-knowledge-graph).*

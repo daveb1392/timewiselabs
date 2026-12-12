@@ -1,0 +1,82 @@
+---
+title: "Quanto custa implementar um agente de IA: desenvolvimento, integrações e operação"
+description: "Calcule o custo completo de um agente de IA com um exemplo explícito de desenvolvimento, tokens, novas tentativas, manutenção e revisão humana."
+date: "2026-09-18"
+author: "Timewise Labs"
+tags: ["ia", "agentes", "custos"]
+translations:
+  en: "https://dreamhatchlabs.com/blog/ai-agent-development-cost"
+  es: "https://timewiselabs.io/es/blog/ai-agent-cost"
+  pt-BR: "https://timewiselabs.io/pt/blog/ai-agent-cost"
+---
+
+O custo de um agente de IA inclui implementação, uso de software e pessoas que o operam. Tokens são uma parte. Integrações, testes, exceções e revisões podem alterar bastante o total.
+
+Não existe um preço universal útil sem definir o processo. Este exercício considera um assistente interno de suporte que consulta informações e redige uma proposta de solução. **Todos os valores, volumes e esforços são premissas ilustrativas: não são tarifas de fornecedores, médias de mercado ou uma proposta da Timewise Labs.** Usamos USD para manter uma única unidade; um orçamento local deve especificar moeda e condições de conversão.
+
+## 1. Faça o orçamento da implementação
+
+Consideramos uma aplicação existente, duas integrações documentadas e uma interface de revisão. O assistente recomenda; ele não executa reembolsos de forma autônoma.
+
+| Trabalho | Horas ilustrativas |
+| --- | ---: |
+| Escopo, processo e critérios de aceitação | 20 |
+| Acesso a dados e duas integrações | 48 |
+| Comportamento do agente e interface | 56 |
+| Avaliação e tratamento de falhas | 32 |
+| Lançamento, monitoramento e transferência | 24 |
+| **Total** | **180** |
+
+Com uma tarifa hipotética de USD 100 por hora, o desenvolvimento soma **USD 18.000**. É o cálculo deste cenário, não um preço aplicável a qualquer agente.
+
+Substitua as horas conforme seus sistemas. APIs sem documentação, identidade, sistemas legados, isolamento entre clientes e aprovações podem ampliar o trabalho. Componentes disponíveis podem reduzi-lo. Apresente separadamente uma contingência baseada nas questões ainda abertas.
+
+## 2. Calcule o uso dos modelos por tarefa
+
+Conte todas as chamadas: classificação, leitura de resultados de ferramentas e geração da resposta. Suponha 6.000 tokens de entrada e 1.500 de saída por tarefa, a USD 3 e USD 15 por milhão, respectivamente.
+
+```text
+Entrada por tarefa = 6.000 / 1.000.000 × 3 = USD 0,018
+Saída por tarefa = 1.500 / 1.000.000 × 15 = USD 0,0225
+Total básico por tarefa = USD 0,0405
+10.000 tarefas = USD 405,00
+```
+
+Uma reserva ilustrativa de 25% para novas tentativas e chamadas adicionais leva o uso a **USD 506,25 mensais**. Após o piloto, substitua o multiplicador pelo consumo observado: novas tentativas podem usar quantidades diferentes de contexto.
+
+Confira como o fornecedor cobra entrada em cache, ferramentas, raciocínio, armazenamento e valores mínimos. Registre a data dos preços e a versão do modelo. Não suponha que tudo está incluído na fórmula de entrada e saída.
+
+## 3. Some operação e revisão
+
+Para as mesmas 10.000 tarefas mensais:
+
+| Item | Premissa | USD por mês |
+| --- | --- | ---: |
+| Uso de modelos | Base mais reserva de 25% | 506,25 |
+| Hospedagem e armazenamento | Reserva de orçamento | 150,00 |
+| Monitoramento | Reserva de orçamento | 75,00 |
+| Manutenção | 12 horas a 100/hora | 1.200,00 |
+| Revisão humana | 500 tarefas, quatro minutos, a 30/hora | 1.000,00 |
+| **Total operacional** | | **2.931,25** |
+
+A revisão é calculada como 500 × 4 / 60 × 30. É uma premissa, não uma promessa de que apenas 5% precisarão de intervenção. Se uma pessoa revisar todos os rascunhos, faça o orçamento para todos.
+
+O exemplo exclui impostos, mudanças nas licenças do CRM, dados externos pagos, incidentes extraordinários e amortização do desenvolvimento. Acrescente-os quando forem aplicáveis.
+
+## 4. Compare resultados aceitos
+
+Se todas as 10.000 tarefas forem aceitas ao final, incluindo as revisadas, o custo operacional será aproximadamente **USD 0,29 por tarefa aceita**, sem o desenvolvimento inicial. Se apenas 8.000 forem aceitas com o mesmo gasto, ele sobe para **USD 0,37**. Contar tentativas pode fazer um sistema pouco confiável parecer barato.
+
+Compare trabalhos equivalentes: uma proposta redigida não equivale a um chamado resolvido. Meça o tempo anterior e o tempo de revisão e correção que permanece antes de afirmar que existe economia.
+
+Em uma estimativa simples, o benefício líquido mensal é o benefício realizado menos o custo operacional incremental. Dividir o investimento inicial por um benefício líquido mensal positivo dá um prazo simples de retorno. Minutos liberados não se tornam automaticamente economia de caixa.
+
+## 5. Identifique o que muda o orçamento
+
+Duplicar a revisão acrescenta USD 1.000 por mês neste cenário. Duplicar o uso dos modelos acrescenta USD 506,25. O objetivo é encontrar qual premissa merece validação antes de otimizar um componente pequeno.
+
+Durante o piloto, meça conversas longas, erros repetidos de ferramentas, solicitações ambíguas e correções. Defina limites e encaminhamento para evitar gasto sem progresso.
+
+Comece [escolhendo entre fluxo e agente](/pt/blog/ai-agent-vs-workflow) e revisando as [falhas de produção](/pt/blog/ai-agents-production). [Entre em contato com a Timewise Labs](/pt/contact) com o processo, os sistemas, o volume e as ações necessárias para preparar um escopo concreto.
+
+*Adaptado do [artigo da Dream Hatch Labs](https://dreamhatchlabs.com/blog/ai-agent-development-cost).*

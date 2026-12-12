@@ -1,0 +1,69 @@
+---
+title: "Automatización de reportes con IA: de los números a explicaciones con evidencia"
+description: "Construí un agente de reportes que calcule cambios de KPIs, revise la calidad de los datos y separe observaciones de causas no demostradas."
+date: "2026-09-30"
+author: "Timewise Labs"
+tags: ["ia", "agentes", "reportes"]
+translations:
+  en: "https://labs4change.com/blog/ai-reporting-agent"
+  es: "https://timewiselabs.io/es/blog/ai-reporting-agent"
+  pt-BR: "https://timewiselabs.io/pt/blog/ai-reporting-agent"
+---
+
+Un agente de reportes puede convertir métricas aprobadas en una explicación útil de lo que cambió. Debe calcular diferencias mediante operaciones verificables, revisar segmentos y respaldar las afirmaciones con evidencia recuperable.
+
+Empezá con un reporte recurrente. Definí audiencia, métrica, período, horario y condiciones que impiden publicarlo. Una consulta programada con un paso de resumen puede alcanzar; agregá investigación autónoma cuando aporte valor.
+
+## Un ejemplo de cambio en ventas
+
+Este reporte ficticio compara dos períodos completos, con la misma definición e importes en USD:
+
+| Región | Período anterior | Período actual | Cambio |
+| --- | ---: | ---: | ---: |
+| Norte | 6.000 | 5.000 | -1.000 |
+| Sur | 4.000 | 3.500 | -500 |
+| **Total** | **10.000** | **8.500** | **-1.500** |
+
+Las ventas totales bajaron 15%. Norte aportó 1.000 de los 1.500 de caída, dos tercios en este ejemplo. Su caída individual fue aproximadamente 16,7%; la de Sur fue 12,5%. La contribución al cambio total y la tasa de variación de un segmento son cálculos diferentes.
+
+Una explicación respaldada sería: «Las ventas bajaron 15% entre los dos períodos completos. Norte contribuyó más a la caída absoluta. El reporte no establece la causa».
+
+«La nueva política de precios hizo que los clientes de Norte se fueran» no está respaldado por la tabla: no contiene datos de precios, abandono ni causalidad.
+
+## Construí el reporte por etapas
+
+1. Consultá la métrica aprobada con períodos explícitos y segmentos permitidos.
+2. Verificá actualización, cobertura y consistencia de la definición.
+3. Calculá diferencias absolutas y relativas con código o SQL.
+4. Identificá los segmentos que explican el cambio aritmético.
+5. Recuperá contexto adicional autorizado cuando sea útil.
+6. Redactá distinguiendo observaciones de hipótesis.
+7. Validá y entregá solo a destinatarios autorizados.
+
+Guardá referencia de consulta, versión de métrica, actualización, límites de período e insumos del cálculo. Un lector debe poder revisar la evidencia de una afirmación importante.
+
+## No conviertas una falla de carga en una alerta comercial
+
+Si falta el último día del período actual, compararlo con un período anterior completo exagera la caída. Verificá los datos antes de interpretar el resultado.
+
+Según el reporte, podés esperar, notificar al responsable o comparar períodos parciales equivalentes con una etiqueta clara. No cambies silenciosamente la comparación para cumplir el horario.
+
+Manejá también una base de comparación igual a cero. El crecimiento porcentual desde cero no es un porcentaje finito normal. Mostrá el movimiento absoluto y explicá la base.
+
+## Delimitá la investigación
+
+Si el agente elige consultas adicionales, restringí dimensiones y fijá límites de tiempo, costo y cantidad de investigaciones. Cortar los datos repetidamente puede encontrar coincidencias, especialmente en grupos pequeños.
+
+Separá contribución descriptiva de explicación causal. La región muestra dónde ocurrió el cambio aritmético; explicar por qué puede requerir más datos, un experimento o revisión analítica.
+
+Usá [definiciones semánticas](/es/blog/semantic-layer-ai) y aplicá permisos tanto al consultar como al entregar. Un reporte generado con una cuenta interna no puede distribuirse más ampliamente de lo que sus datos permiten.
+
+## Probá antes de automatizar la entrega
+
+Incluí la tabla del ejemplo, ausencia de cambios, base cero, período incompleto y un segmento que crece mientras otro cae. Verificá que las contribuciones reconcilien con el total y que el texto no invente causas.
+
+Evaluá números, períodos, evidencia y narrativa por separado. Al principio revisá antes de enviar y asigná un responsable a los problemas de calidad. Incluí ese tiempo en el costo operativo.
+
+La [guía de agentes de datos](/es/blog/build-ai-data-agent) explica la interfaz de consulta. [Timewise Labs puede ayudarte a implementar el reporte](/es/services/data-analytics) sobre los KPIs que tu equipo ya utiliza.
+
+*Adaptado del [artículo de Labs4Change](https://labs4change.com/blog/ai-reporting-agent).*

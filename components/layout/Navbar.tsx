@@ -7,7 +7,7 @@ import { MobileMenu } from "./MobileMenu";
 
 export async function Navbar() {
   const t = await getTranslations("nav");
-  const links = (["services", "products", "about", "blog"] as const).map(key => (
+  const links = (["projects", "about", "products", "blog"] as const).map(key => (
     <Link key={key} href={NAV_HREFS[key]}>{t(key)}</Link>
   ));
   return (

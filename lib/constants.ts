@@ -7,10 +7,11 @@ export const SITE = {
   ruc: "80149468",
 };
 
-export const NAV_KEYS = ["home", "services", "products", "about", "blog", "caseStudies", "contact"] as const;
+export const NAV_KEYS = ["home", "projects", "services", "products", "about", "blog", "caseStudies", "contact"] as const;
 
 export const NAV_HREFS: Record<(typeof NAV_KEYS)[number], string> = {
   home: "/",
+  projects: "/#projects",
   products: "/#products",
   services: "/services",
   caseStudies: "/case-studies",

@@ -1,3 +1,4 @@
+import { isPublishedUrl, publishedTranslations } from "./publication";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -12,6 +13,7 @@ export type BlogFrontmatter = {
   author?: string;
   tags?: string[];
   minRead?: number;
+  translations?: Record<string, string>;
 };
 
 export type BlogPost = BlogFrontmatter & {
@@ -30,6 +32,8 @@ export function getAllSlugs(locale: string): string[] {
 }
 
 export function getPost(locale: string, slug: string): BlogPost | null {
+  if (!["es", "pt"].includes(locale) || !/^[a-z0-9-]+$/.test(slug) ||
+    !isPublishedUrl(`/${locale}/blog/${slug}`)) return null;
   const dir = path.join(BLOG_ROOT, locale);
   const candidates = [path.join(dir, `${slug}.mdx`), path.join(dir, `${slug}.md`)];
   const filepath = candidates.find((p) => fs.existsSync(p));
@@ -44,6 +48,7 @@ export function getPost(locale: string, slug: string): BlogPost | null {
     locale,
     content,
     ...frontmatter,
+    translations: publishedTranslations(frontmatter.translations),
     minRead: frontmatter.minRead ?? Math.max(1, Math.round(content.split(/\s+/).length / 200)),
   };
 }

@@ -6,15 +6,15 @@ export async function CTABanner() {
   const t = await getTranslations("ctaBanner");
 
   return (
-    <section className="bg-navy">
+    <section className="closing">
       <div className="mx-auto max-w-[1200px] px-6 py-20 text-center">
-        <h2 className="font-display text-3xl text-white md:text-4xl">{t("title")}</h2>
-        <p className="mx-auto mt-4 max-w-xl text-ice">{t("subtitle")}</p>
+        <h2 className="section-title">{t("title")}</h2>
+        <p className="mx-auto mt-4 max-w-xl text-text-mid">{t("subtitle")}</p>
         <a
           href={SITE.calendly}
           target="_blank"
           rel="noreferrer"
-          className="mt-8 inline-block rounded-md bg-accent px-8 py-3 text-sm font-semibold text-white hover:bg-accent-hover"
+          className="pill mt-8"
         >
           {t("cta")}
         </a>

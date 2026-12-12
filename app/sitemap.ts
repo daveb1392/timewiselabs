@@ -1,8 +1,10 @@
+export const dynamic = "force-dynamic";
+
 import type { MetadataRoute } from "next";
 
 import { SITE } from "@/lib/constants";
 import { routing } from "@/i18n/routing";
-import { getAllSlugs } from "@/lib/blog";
+import { getAllPosts } from "@/lib/blog";
 
 const staticRoutes = [
   "",
@@ -33,10 +35,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: path === "" ? 1 : 0.7,
       });
     }
-    for (const slug of getAllSlugs(locale)) {
+    for (const post of getAllPosts(locale)) {
       entries.push({
-        url: `${SITE.url}/${locale}/blog/${slug}`,
-        lastModified: now,
+        url: `${SITE.url}/${locale}/blog/${post.slug}`,
+        lastModified: new Date(post.date),
+        ...(post.translations ? { alternates: { languages: post.translations } } : {}),
         changeFrequency: "monthly" as const,
         priority: 0.6,
       });

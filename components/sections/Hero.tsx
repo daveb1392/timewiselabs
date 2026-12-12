@@ -10,11 +10,11 @@ export async function Hero() {
       <div className="wrap hero-layout">
         <div className="pitch">
           <p className="kicker"><i />{t("eyebrow")}</p>
-          <h1>{t("title")}<br />{t("line")}<br /><em>{t("region")}</em></h1>
+          <h1>{t("title")}<br />{t("line")}<br /><span>{t("region")}</span></h1>
           <p className="intro">{t("subtitle")}</p>
           <div className="actions">
             <Link className="pill" href="/contact">{t("ctaPrimary")} <ArrowUpRight size={19} /></Link>
-            <a className="pill outline-btn" href="#products">{t("ctaSecondary")} <ArrowDown size={17} /></a>
+            <a className="pill outline-btn" href="#projects">{t("ctaSecondary")} <ArrowDown size={17} /></a>
           </div>
         </div>
         <div className="earth" aria-hidden="true">

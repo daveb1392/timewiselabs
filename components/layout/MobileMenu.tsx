@@ -10,7 +10,7 @@ export function MobileMenu({label, children}: {label: string; children: React.Re
       <button aria-label={label} aria-expanded={open} onClick={() => setOpen(!open)}>
         {open ? <X /> : <Menu />}
       </button>
-      {open && <nav onClick={() => setOpen(false)}>{children}</nav>}
+      {open && <nav className="menu-panel" onClick={() => setOpen(false)}>{children}</nav>}
     </div>
   );
 }

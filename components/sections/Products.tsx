@@ -12,7 +12,7 @@ export async function Products() {
     <section id="products" className="portfolio">
       <div className="wrap">
         <p className="kicker">{t("label")}</p>
-        <h2>{t("title")} <span>🇵🇾</span></h2>
+        <h2>{t("title")}</h2>
         <div className="pair">
           {products.map(({name, href, key, Icon}) => (
             <a key={key} className={key} href={href} target="_blank" rel="noreferrer">

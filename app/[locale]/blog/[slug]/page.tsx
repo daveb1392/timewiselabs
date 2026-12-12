@@ -1,3 +1,6 @@
+import { PublishedArticleLink } from "@/components/PublishedArticleLink";
+export const dynamic = "force-dynamic";
+
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
@@ -5,15 +8,9 @@ import remarkGfm from "remark-gfm";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { Link } from "@/i18n/navigation";
-import { getAllSlugs, getPost } from "@/lib/blog";
-import { routing } from "@/i18n/routing";
+import { getPost } from "@/lib/blog";
 import { CTABanner } from "@/components/sections/CTABanner";
-
-export function generateStaticParams() {
-  return routing.locales.flatMap((locale) =>
-    getAllSlugs(locale).map((slug) => ({ locale, slug })),
-  );
-}
+import { SITE } from "@/lib/constants";
 
 export async function generateMetadata({
   params,
@@ -22,16 +19,21 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, slug } = await params;
   const post = getPost(locale, slug);
-  if (!post) return {};
+  if (!post) notFound();
   return {
     title: post.title,
     description: post.description,
-    alternates: { canonical: `/${locale}/blog/${slug}` },
+    alternates: {
+      canonical: `/${locale}/blog/${slug}`,
+      languages: post.translations,
+    },
     openGraph: {
       type: "article",
       title: post.title,
       description: post.description,
       publishedTime: post.date,
+      url: `${SITE.url}/${locale}/blog/${slug}`,
+      authors: [post.author ?? SITE.name],
     },
   };
 }
@@ -51,11 +53,28 @@ export default async function BlogPostPage({
     day: "numeric",
     month: "long",
     year: "numeric",
+    timeZone: "UTC",
   });
+
+  const url = `${SITE.url}/${locale}/blog/${slug}`;
+  const article = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": `${url}#article`,
+    headline: post.title,
+    description: post.description,
+    datePublished: post.date,
+    inLanguage: locale === "pt" ? "pt-BR" : "es",
+    url,
+    author: { "@type": "Organization", name: post.author ?? SITE.name, url: SITE.url },
+    publisher: { "@id": `${SITE.url}/#organization` },
+    mainEntityOfPage: { "@type": "WebPage", "@id": url },
+  };
 
   return (
     <>
       <article className="bg-white">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(article).replace(/</g, "\\u003c") }} />
         <div className="mx-auto max-w-[760px] px-6 py-16">
           <Link href="/blog" className="text-sm font-semibold text-accent hover:text-accent-hover">
             {t("backToBlog")}
@@ -77,6 +96,7 @@ export default async function BlogPostPage({
           <div className="prose mt-12">
             <MDXRemote
               source={post.content}
+              components={{ a: PublishedArticleLink }}
               options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
             />
           </div>

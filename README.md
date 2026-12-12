@@ -41,6 +41,23 @@ Visit:
 - http://localhost:3000/pt
 - http://localhost:3000/es/anthropic-program
 
+## Resend contacts
+
+Set `RESEND_API_KEY` to a key in the shared Resend account with access to emails
+and contacts. Set `RESEND_AUDIENCE_ID` to the same audience/segment ID used by
+Labs4Change and Dream Hatch Labs, locally and in the hosting environment.
+Set `RESEND_FROM_ADDRESS` to a sender on a verified Resend domain. Production
+uses `Timewise Labs <hello@updates.labs4change.com>` until `timewiselabs.io` is
+verified; replies still go to the submitter's email address.
+Both the contact form and program application save the sender's email and name
+to that segment after delivering the inquiry to `CONTACT_FORM_TO`. Existing
+unsubscribe preferences are not explicitly changed. Resend now calls audiences
+[segments](https://resend.com/docs/dashboard/segments/migrating-from-audiences-to-segments).
+
+Contact synchronization failures are logged without rejecting an already delivered
+inquiry; the inquiry email retains the sender's details for recovery. This captures
+future submissions; older inquiry emails are not imported automatically.
+
 ## Content
 
 All copy lives in `messages/es.json` and `messages/pt.json`. Edit there to change site text without touching components.

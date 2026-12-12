@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DM_Sans, DM_Serif_Display } from "next/font/google";
+import { Manrope, Sora } from "next/font/google";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
@@ -11,13 +11,12 @@ import { routing } from "@/i18n/routing";
 
 import "../globals.css";
 
-const dmSans = DM_Sans({
+const bodyFont = Manrope({
   variable: "--font-body",
   subsets: ["latin"],
 });
 
-const dmSerif = DM_Serif_Display({
-  weight: "400",
+const headingFont = Sora({
   variable: "--font-display",
   subsets: ["latin"],
 });
@@ -128,7 +127,7 @@ export default async function LocaleLayout({
           </>
         )}
       </head>
-      <body className={`${dmSans.variable} ${dmSerif.variable} bg-white antialiased`}>
+      <body className={`${bodyFont.variable} ${headingFont.variable} bg-white antialiased`}>
         <NextIntlClientProvider messages={messages}>
           <Navbar />
           <main>{children}</main>

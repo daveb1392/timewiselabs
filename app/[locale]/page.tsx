@@ -3,7 +3,7 @@ import { Team } from "@/components/sections/Team";
 import { setRequestLocale } from "next-intl/server";
 
 import { Hero } from "@/components/sections/Hero";
-import { ServicesGrid } from "@/components/sections/ServicesGrid";
+import { Projects } from "@/components/sections/Projects";
 import { FAQ } from "@/components/sections/FAQ";
 import { CTABanner } from "@/components/sections/CTABanner";
 
@@ -18,10 +18,10 @@ export default async function HomePage({
   return (
     <>
       <Hero />
-      <Products />
-      <ServicesGrid />
+      <Projects />
       <Team />
       <FAQ />
+      <Products />
       <CTABanner />
     </>
   );
