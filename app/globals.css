@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-navy: #0a2540;
+  --color-navy: #081728;
   --color-navy-mid: #143a63;
   --color-slate: #29405e;
   --color-steel: #5f7796;
   --color-sky: #8aabd1;
   --color-ice: #e8eef7;
   --color-snow: #f6f8fb;
-  --color-accent: #e0594e;
-  --color-accent-hover: #c44a40;
+  --color-accent: #00776f;
+  --color-accent-hover: #005751;
   --color-warm: #f2b544;
   --color-text: #1a1d26;
   --color-text-mid: #4a5068;
@@ -134,4 +134,80 @@ body {
   border: 0;
   border-top: 1px solid var(--color-border);
   margin: 2rem 0;
+}
+
+/* Studio */
+:root { --night: #040c16; --mint: #59efda; }
+html { scroll-padding-top: 76px; }
+.wrap { width: min(1192px, 88%); margin-inline: auto; }
+.site-head, .orbit, .portfolio { background: var(--night); color: white; }
+.site-head { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid #ffffff18; }
+.site-head .wrap, .site-head nav, .wordmark, .pill, .actions, .kicker, .pair h3 {
+  align-items: center;
+}
+.site-head .wrap { display: flex; justify-content: space-between; height: 76px; }
+.wordmark { display: flex; gap: 10px; font-size: 23px; letter-spacing: -.05em; font-weight: 700; }
+.wordmark svg { color: var(--mint); width: 32px; height: 32px; }
+.site-head nav { gap: 32px; font-size: 15px; font-weight: 500; color: #d6e1eb; }
+.site-head select { background: var(--night); color: white; border: none; padding: 6px 0; cursor: pointer; }
+.site-head nav a:hover { color: var(--mint); }
+.pill { display: inline-flex; justify-content: center; gap: 16px; border-radius: 40px; padding: 15px 25px; color: var(--night); background: var(--mint); font-weight: 650; font-size: 16px; transition: background .2s, transform .2s; }
+.pill:hover { background: #aaffe9; transform: translateY(-2px); }
+.booking { font-size: 14px; padding: 11px 19px; gap: 10px; }
+.outline-btn { color: white; background: transparent; border: 1px solid #ffffff50; }
+.outline-btn:hover { background: #ffffff15; }
+.orbit { overflow: hidden; }
+.hero-layout { position: relative; display: flex; align-items: center; min-height: clamp(550px, 47vw, 665px); }
+.pitch { padding: 68px 0; position: relative; z-index: 1; }
+.kicker { display: flex; gap: 12px; color: var(--mint); font: 600 12px/1.4 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .14em; }
+.kicker i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 5px #59efda1a, 0 0 15px #59efda80; margin-left: 4px; }
+.pitch h1 { font-size: clamp(54px, 6.15vw, 87px); line-height: 1.01; margin: 26px 0; letter-spacing: -.063em; font-weight: 570; }
+.pitch em { font-family: var(--font-display), Georgia, serif; font-weight: 400; color: var(--mint); letter-spacing: -.045em; }
+.intro { font-size: clamp(17px, 1.38vw, 20px); line-height: 1.55; max-width: min(39vw, 515px); color: #b3c3d4; }
+.actions { display: flex; gap: 14px; margin-top: 34px; }
+.earth { position: absolute; width: 59%; right: -6%; }
+.earth span { position: absolute; top: 60.86%; left: 54.13%; transform: translate(32%, -50%); border: 1px solid #76e5ef66; border-radius: 20px; background: #041523e8; color: #eaffff; padding: 5px 12px; font-size: 13px; font-weight: 600; }
+.earth span:before { content: ""; position: absolute; width: 24%; height: 1px; background: white; top: 50%; right: 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .earth:after { content: ""; position: absolute; left: 54.13%; top: 60.86%; translate: -50% -50%; width: 5%; aspect-ratio: 1; border-radius: 50%; border: 2px solid white; animation: signal 2.7s infinite ease-out; }
+  @keyframes signal { from { scale: .5; } to { scale: 2.4; opacity: 0; } }
+}
+.portfolio { border-top: 1px solid #ffffff1c; background: #091420; padding: 64px 0 84px; }
+.portfolio h2, .team .wrap > :is(h1,h2), .section-title { font-size: clamp(36px, 3.6vw, 54px); letter-spacing: -.055em; line-height: 1.1; margin-top: 15px; font-weight: 570; }
+.portfolio h2 span { font-size: .65em; vertical-align: middle; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 36px; }
+.portfolio a { border: 1px solid #ffffff29; border-radius: 22px; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; transition: border-color .2s; background: radial-gradient(ellipse at top right, var(--glow), transparent 75%), #111e2e; }
+.events { --glow: #54378d; --tone: #d3b7ff; }
+.prices { --glow: #095856; --tone: var(--mint); }
+.portfolio a:hover { border-color: var(--tone); }
+.pair h3 { display: flex; gap: 12px; font-size: 30px; font-weight: 600; letter-spacing: -.04em; }
+.portfolio svg, .portfolio strong { color: var(--tone); }
+.portfolio a p { color: #d5ddea; max-width: 44ch; line-height: 1.65; margin: 20px 0 32px; flex: 1; }
+.portfolio strong { font-size: 14px; }
+.team { padding: 80px 0; background: #edf6f6; }
+.team .kicker { color: var(--color-accent); }
+.team .monogram { flex-shrink: 0; background: var(--night); color: var(--mint); display: grid; place-items: center; border-radius: 100%; width: 74px; height: 74px; font: 26px var(--font-display), serif; }
+.team .member-name { font-weight: 600; letter-spacing: -.04em; line-height: 1.15; font-size: clamp(22px, 2vw, 30px); }
+@media (width < 1024px) {
+  .site-head nav { position: absolute; top: 100%; left: 0; right: 0; background: var(--night); display: grid; padding: 26px 6%; border-block: 1px solid #ffffff25; max-height: 80vh; overflow: auto; }
+  .site-head button { display: block; }
+  .actions .pill { font-size: 14px; padding: 12px 16px; gap: 8px; }
+  .intro { max-width: 44vw; }
+}
+@media (width < 760px) {
+  .site-head .wrap { height: 66px; }
+  .wordmark { font-size: 20px; gap: 7px; }
+  .wordmark svg { width: 27px; }
+  .booking { display: none; }
+  .hero-layout { flex-direction: column; }
+  .pitch { padding: 48px 0 0; width: 100%; }
+  .pitch h1 { font-size: min(11.7vw, 68px); margin: 21px 0; }
+  .intro { max-width: 490px; font-size: 16px; }
+  .actions { gap: 9px; margin-top: 24px; flex-wrap: wrap; }
+  .actions .pill { font-size: clamp(12px, 3.5vw, 15px); padding-inline: 3.1vw; }
+  .earth { position: relative; right: auto; width: min(113%, 500px); margin: 0 0 -3%; flex-shrink: 0; }
+  .earth span { font-size: 11px; }
+  .pair { grid-template-columns: 1fr; }
+  .team, .portfolio { padding: 52px 0; }
 }

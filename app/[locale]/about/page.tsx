@@ -1,3 +1,4 @@
+import { Team } from "@/components/sections/Team";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
@@ -25,12 +26,7 @@ export default async function AboutPage({
 
   return (
     <>
-      <section className="bg-snow">
-        <div className="mx-auto max-w-[900px] px-6 py-20">
-          <h1 className="font-display text-4xl text-navy md:text-5xl">{t("title")}</h1>
-          <p className="mt-5 text-xl text-text-mid">{t("lead")}</p>
-        </div>
-      </section>
+      <Team about />
       <section className="bg-white">
         <div className="mx-auto max-w-[800px] px-6 py-20">
           <div className="space-y-5 text-text-mid">

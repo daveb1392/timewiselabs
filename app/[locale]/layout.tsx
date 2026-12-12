@@ -102,7 +102,8 @@ export default async function LocaleLayout({
     areaServed: ["PY", "AR", "BR"],
     knowsAbout: [
       "Data Analytics",
-      "AI Consulting",
+      "AI Implementation",
+      "Digital Product Development",
       "BigQuery",
       "Snowflake",
       "dbt",

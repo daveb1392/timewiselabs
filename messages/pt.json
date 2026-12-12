@@ -1,8 +1,8 @@
 {
   "metadata": {
     "siteName": "Timewise Labs",
-    "title": "Timewise Labs — Consultoria de dados e IA para a América Latina",
-    "description": "Consultoria em análise de dados e inteligência artificial para empresas no Brasil, Argentina e Paraguai. Estratégia, implementação e times fracionados.",
+    "title": "Implementação de IA e desenvolvimento de produtos na América Latina | Timewise Labs",
+    "description": "Integramos IA aos processos da sua empresa e desenvolvemos produtos digitais, do primeiro protótipo ao lançamento. Feitos no Paraguai — Asukeai e FarmaPulso.",
     "ogLocale": "pt_BR"
   },
   "nav": {
@@ -12,7 +12,9 @@
     "blog": "Blog",
     "about": "Quem somos",
     "contact": "Contato",
-    "bookCall": "Agendar uma conversa"
+    "bookCall": "Agendar conversa",
+    "menu": "Menu",
+    "products": "Produtos"
   },
   "languageSwitcher": {
     "label": "Idioma",
@@ -20,18 +22,30 @@
     "pt": "Português"
   },
   "hero": {
-    "eyebrow": "Consultoria de dados e IA · América Latina",
-    "title": "Transformamos dados em decisões, e decisões em resultados",
-    "subtitle": "Trabalhamos com empresas no Brasil, Argentina e Paraguai para desenhar, implementar e operar plataformas de dados modernas e casos de uso de inteligência artificial que geram valor real.",
-    "ctaPrimary": "Vamos conversar sobre seu projeto",
-    "ctaSecondary": "Ver serviços"
+    "eyebrow": "Assunção, Paraguai",
+    "title": "IA e produtos",
+    "line": "digitais para a",
+    "region": "América Latina.",
+    "subtitle": "Integramos IA aos processos da sua empresa e desenvolvemos produtos digitais, do primeiro protótipo ao lançamento.",
+    "ctaPrimary": "Vamos conversar",
+    "ctaSecondary": "Ver produtos"
   },
   "trustBar": {
-    "label": "Time com experiência em empresas como"
+    "label": "Trabalhamos com o stack moderno de dados e IA",
+    "logos": [
+      "BigQuery",
+      "Snowflake",
+      "dbt",
+      "Looker",
+      "Omni",
+      "Anthropic",
+      "OpenAI",
+      "Postgres"
+    ]
   },
   "services": {
     "sectionTitle": "O que fazemos",
-    "sectionSubtitle": "Três áreas, uma mesma abordagem: foco, clareza e entregas que de fato são usadas.",
+    "sectionSubtitle": "Começamos com uma tarefa concreta, testamos a solução com sua equipe e a colocamos em produção.",
     "viewAll": "Ver todos os serviços",
     "dataAnalytics": {
       "title": "Análise de dados",
@@ -45,8 +59,8 @@
       "cta": "Conhecer o serviço"
     },
     "aiConsulting": {
-      "title": "Consultoria em IA",
-      "summary": "Identificamos os casos de uso de IA com melhor retorno para o seu negócio e os levamos à produção. Estratégia, protótipos e implantações integradas aos seus sistemas existentes.",
+      "title": "Implementação de IA",
+      "summary": "Conectamos a IA aos seus sistemas para classificar pedidos, extrair dados de documentos ou responder a perguntas com fontes internas.",
       "bullets": [
         "Descoberta e priorização de casos de uso",
         "Protótipos com LLMs e agentes",
@@ -65,6 +79,17 @@
         "Datasets sob medida, com orçamento à parte"
       ],
       "cta": "Conhecer o serviço"
+    },
+    "product": {
+      "title": "Desenvolvimento de produtos",
+      "summary": "Projetamos e desenvolvemos aplicações web com sua equipe. Testamos o fluxo principal com usuários antes de investir em novas funcionalidades.",
+      "bullets": [
+        "Pesquisa com usuários",
+        "Design e protótipos interativos",
+        "Desenvolvimento e integração de APIs",
+        "Lançamento e melhorias com dados de uso"
+      ],
+      "cta": "Ver nossos produtos"
     }
   },
   "whyUs": {
@@ -95,7 +120,7 @@
   },
   "servicesPage": {
     "title": "Serviços",
-    "subtitle": "Acompanhamos sua empresa da estratégia à implementação, em dados e inteligência artificial."
+    "subtitle": "Começamos com uma tarefa concreta, testamos a solução com sua equipe e a colocamos em produção."
   },
   "dataAnalyticsPage": {
     "title": "Análise de dados",
@@ -150,17 +175,25 @@
     "cta": "Vamos falar sobre o seu caso"
   },
   "aboutPage": {
-    "title": "Sobre a Timewise Labs",
-    "lead": "Somos uma consultoria de dados e inteligência artificial com base em Assunção, Paraguai, atendendo empresas em toda a América Latina.",
+    "title": "Quem somos",
+    "lead": "Somos a equipe da Timewise Labs. De Assunção, implementamos IA para empresas da América Latina e criamos produtos próprios como Asukeai e FarmaPulso.",
     "paragraphs": [
-      "Nascemos para aproximar a consultoria de dados e IA de nível global do contexto regional, com foco em empresas que precisam de resultados concretos e não de apresentações bonitas.",
-      "Combinamos experiência internacional com conhecimento de campo: entendemos como opera um time de finanças em Assunção, como pensa um comercial em Buenos Aires e o que precisa um diretor de operações em São Paulo.",
-      "Não vendemos horas, vendemos resultados. Trabalhamos em sprints curtos, deixamos documentação útil e formamos seu time para que a solução continue funcionando quando partirmos."
+      "No Paraguai, criamos o Asukeai para ajudar as pessoas a encontrar eventos perto de casa. Com o FarmaPulso, partimos de outra pergunta do dia a dia. Em qual farmácia vale a pena comprar um medicamento e como o preço mudou?",
+      "Quando trabalhamos com a sua empresa, começamos do mesmo jeito. Conversamos com quem executa a tarefa, observamos onde a equipe perde tempo e testamos uma solução com exemplos reais. Depois, integramos a solução às ferramentas da equipe e ensinamos como mantê-la."
     ],
     "company": {
       "heading": "Dados da empresa",
       "name": "Timewise Labs E.A.S. Unipersonal",
       "ruc": "RUC: 80149468"
+    },
+    "more": "Conheça a equipe",
+    "david": {
+      "role": "Consultor de dados e IA",
+      "bio": "David projeta plataformas de dados e desenvolve agentes de IA que automatizam tarefas como preparar relatórios e responder a perguntas de negócio. Já ensinou Looker e LookML a mais de 16 mil alunos."
+    },
+    "mario": {
+      "role": "Engenheiro de analytics",
+      "bio": "Mario integra dados de diferentes fontes e define como cada métrica é calculada. Assim, as equipes podem consultar os mesmos números em um painel do Looker ou por meio de um agente de IA."
     }
   },
   "contactPage": {
@@ -191,10 +224,6 @@
     "title": "Termos e condições",
     "lastUpdated": "Última atualização: 1 de junho de 2026",
     "body": "O uso deste site implica a aceitação destes termos. Os conteúdos publicados são informativos e não constituem assessoria profissional vinculante. Qualquer engajamento com a Timewise Labs E.A.S. Unipersonal é regido por um contrato de serviços assinado separadamente."
-  },
-  "trustBar": {
-    "label": "Trabalhamos com o stack moderno de dados e IA",
-    "logos": ["BigQuery", "Snowflake", "dbt", "Looker", "Omni", "Anthropic", "OpenAI", "Postgres"]
   },
   "process": {
     "sectionTitle": "Como trabalhamos",
@@ -559,7 +588,7 @@
     "serviceName": "Venda de dados empresariais para IA"
   },
   "footer": {
-    "tagline": "Consultoria de dados e IA em Assunção, atendendo empresas em toda a América Latina.",
+    "tagline": "IA e desenvolvimento de produtos para a América Latina, com sede em Assunção, Paraguai.",
     "servicesHeading": "Serviços",
     "navHeading": "Navegação",
     "legalHeading": "Legal",
@@ -567,5 +596,11 @@
     "privacy": "Privacidade",
     "terms": "Termos",
     "copyright": "© {year} Timewise Labs E.A.S. Unipersonal. Todos os direitos reservados."
+  },
+  "products": {
+    "label": "Nossos produtos",
+    "title": "Feitos no Paraguai",
+    "events": "Um guia para descobrir shows, oficinas e outros eventos no Paraguai. Pergunte ao assistente de IA o que fazer neste fim de semana.",
+    "prices": "Um comparador de preços de farmácias paraguaias. Busque um medicamento, consulte o histórico de preços e receba alertas quando o preço cair."
   }
 }

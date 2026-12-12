@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="12" fill="#0a2540"/>
-  <text x="32" y="40" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#f2b544" text-anchor="middle">TW</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#55f5de" stroke-width="1.6">
+<rect width="24" height="24" fill="#040c16" stroke="none" rx="5"/>
+<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>
+<circle cx="18.4" cy="5.6" r="2" fill="#040c16"/><circle cx="8" cy="12" r="2" fill="#040c16"/>
 </svg>

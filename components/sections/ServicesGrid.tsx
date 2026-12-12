@@ -10,9 +10,9 @@ export async function ServicesGrid() {
   return (
     <section className="bg-white">
       <div className="mx-auto max-w-[1200px] px-6 py-20">
-        <h2 className="font-display text-3xl text-navy md:text-4xl">{t("sectionTitle")}</h2>
+        <h2 className="section-title">{t("sectionTitle")}</h2>
         <p className="mt-3 max-w-2xl text-text-mid">{t("sectionSubtitle")}</p>
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid gap-6 md:grid-cols-2 gap-y-6">
           {SERVICES.map(({ key, href }) => {
             const bullets = t.raw(`${key}.bullets`) as string[];
             return (
@@ -20,7 +20,7 @@ export async function ServicesGrid() {
                 key={key}
                 className="flex flex-col rounded-xl border border-border bg-snow p-8 transition hover:border-navy/40 hover:shadow-sm"
               >
-                <h3 className="font-display text-2xl text-navy">{t(`${key}.title`)}</h3>
+                <h3 className="font-semibold text-2xl text-navy">{t(`${key}.title`)}</h3>
                 <p className="mt-3 text-text-mid">{t(`${key}.summary`)}</p>
                 <ul className="mt-5 space-y-2 text-sm text-text-mid">
                   {bullets.map((b) => (

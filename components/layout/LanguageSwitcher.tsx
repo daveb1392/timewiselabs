@@ -31,7 +31,7 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
       >
         {routing.locales.map((l) => (
           <option key={l} value={l}>
-            {t(l)}
+            {l.toUpperCase()}
           </option>
         ))}
       </select>

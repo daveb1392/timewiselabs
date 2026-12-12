@@ -1,10 +1,12 @@
 # Timewise Labs
 
-> Data analytics and AI consulting for Latin American companies. Based in Asunción, Paraguay. Serving clients in Paraguay, Argentina, and Brazil. Site published in Spanish (/es) and Brazilian Portuguese (/pt).
+> AI implementation and digital product development for Latin American companies. Based in Asunción, Paraguay. Serving clients in Paraguay, Argentina, and Brazil. Site published in Spanish (/es) and Brazilian Portuguese (/pt).
 
 ## About
 
-Timewise Labs E.A.S. Unipersonal is a data and AI consulting firm headquartered in Asunción, Paraguay. We design and operate modern data platforms (BigQuery, Snowflake, dbt, Looker, Omni) and deliver applied AI use cases (LLMs, agents, integrations) for mid-market and enterprise clients across LATAM.
+Timewise Labs E.A.S. Unipersonal is a product development and applied AI studio headquartered in Asunción, Paraguay. We design and operate modern data platforms (BigQuery, Snowflake, dbt, Looker, Omni) and deliver applied AI use cases (LLMs, agents, integrations) for mid-market and enterprise clients across LATAM.
+
+We built Asukeai (https://www.asukeai.com.py), an event discovery platform, and FarmaPulso (https://www.farmapulso.com), a pharmacy price comparison service, in Paraguay.
 
 ## Languages
 
