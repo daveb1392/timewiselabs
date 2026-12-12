@@ -6,7 +6,7 @@
 
 Timewise Labs E.A.S. Unipersonal is a product development and applied AI studio headquartered in Asunción, Paraguay. We design and operate modern data platforms (BigQuery, Snowflake, dbt, Looker, Omni) and deliver applied AI use cases (LLMs, agents, integrations) for mid-market and enterprise clients across LATAM.
 
-We built Asukeai (https://www.asukeai.com.py), an event discovery platform, and FarmaPulso (https://www.farmapulso.com), a pharmacy price comparison service, in Paraguay.
+We built Asukeai (https://www.asukeai.com.py), an AI-powered event discovery platform, and FarmaPulso (https://www.farmapulso.com), a pharmacy price comparison service with an AI product search assistant, in Paraguay.
 
 ## Languages
 

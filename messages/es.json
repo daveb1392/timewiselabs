@@ -2,7 +2,7 @@
   "metadata": {
     "siteName": "Timewise Labs",
     "title": "Implementación de IA y desarrollo de productos en LATAM | Timewise Labs",
-    "description": "Integramos IA en los procesos de tu empresa y desarrollamos productos digitales, desde el primer prototipo hasta el lanzamiento. Hechos en Paraguay — Asukeai y FarmaPulso.",
+    "description": "Implementamos IA y desarrollamos software a medida para empresas de América Latina. En Paraguay creamos Asukeai y FarmaPulso, dos productos impulsados por IA.",
     "ogLocale": "es_PY"
   },
   "nav": {
@@ -656,10 +656,10 @@
     "copyright": "© {year} Timewise Labs E.A.S. Unipersonal. Todos los derechos reservados."
   },
   "products": {
-    "label": "Productos propios",
+    "label": "Productos propios con IA",
     "title": "Lo que creamos en Paraguay",
-    "events": "Encuentra conciertos, talleres y planes para el fin de semana con un asistente de IA.",
-    "prices": "Compara precios de medicamentos entre farmacias y recibe una alerta cuando bajen."
+    "events": "¿Qué hay para hacer este fin de semana? El asistente de IA de Asukeai encuentra conciertos, talleres y otros eventos según tus gustos y tu ciudad.",
+    "prices": "Describe lo que buscas y el asistente de IA de FarmaPulso te ayuda a encontrarlo. Compara precios entre farmacias y recibe alertas cuando bajen."
   },
   "projects": {
     "title": "En qué trabajamos",
