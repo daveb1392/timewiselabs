@@ -1,10 +1,17 @@
-import { ArrowUpRight, AudioLines, Pill } from "lucide-react";
+import { ArrowUpRight, AudioLines, Pill, ReceiptText, Workflow, Database, ChartNoAxesCombined } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
 const products = [
   {name: "Asukeai", href: "https://www.asukeai.com.py", key: "events", Icon: AudioLines},
   {name: "FarmaPulso", href: "https://www.farmapulso.com", key: "prices", Icon: Pill},
 ];
+
+const tools = [
+  { key: "office", Icon: ReceiptText },
+  { key: "operations", Icon: Workflow },
+  { key: "platform", Icon: Database },
+  { key: "insights", Icon: ChartNoAxesCombined },
+] as const;
 
 export async function Products() {
   const t = await getTranslations("products");
@@ -21,6 +28,23 @@ export async function Products() {
               <strong>{new URL(href).hostname.slice(4)}</strong>
             </a>
           ))}
+        </div>
+        <div className="business-tools">
+          <div>
+            <h2>{t("tools.title")}</h2>
+            <p>{t("tools.lead")}</p>
+          </div>
+          <div>
+            {tools.map(({ key, Icon }) => (
+              <article key={key}>
+                <Icon size={24} aria-hidden="true" />
+                <div>
+                  <h3>{t(`tools.${key}`)}</h3>
+                  <p>{t(`tools.${key}Body`)}</p>
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
       </div>
     </section>

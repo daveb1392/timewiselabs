@@ -252,3 +252,22 @@ html[lang="pt"] .pitch h1 { font-size: min(4.92vw, 70px); }
 .work-grid summary svg { flex-shrink: 0; }
 .work-grid details[open] svg { transform: rotate(45deg); }
 .work-grid p { font-size: 16px; margin: -4px 0 18px; }
+
+.business-tools {
+  --tone: var(--mint);
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 8%;
+  border-top: 1px solid #ffffff29;
+  margin-top: 64px;
+  padding-top: 56px;
+}
+.business-tools h2 { font-size: clamp(30px, 3vw, 42px); text-wrap: balance; }
+.business-tools h3 { font-size: 20px; font-weight: 560; letter-spacing: -.035em; }
+.business-tools p { margin-top: 10px; color: #bfceda; line-height: 1.65; max-width: 60ch; }
+.business-tools article { display: grid; grid-template-columns: auto 1fr; gap: 18px; }
+.business-tools article + article { margin-top: 26px; padding-top: 26px; border-top: 1px solid #ffffff20; }
+.business-tools svg { margin-top: 3px; }
+@media (width < 760px) {
+  .business-tools { grid-template-columns: 1fr; gap: 32px; margin-top: 40px; padding-top: 40px; }
+}

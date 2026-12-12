@@ -659,7 +659,19 @@
     "label": "Produtos próprios com IA",
     "title": "O que criamos no Paraguai",
     "events": "O que fazer neste fim de semana? O assistente de IA do Asukeai encontra shows, oficinas e outros eventos de acordo com seus interesses e sua cidade.",
-    "prices": "Descreva o que procura e o assistente de IA do FarmaPulso ajuda você a encontrar o produto. Compare preços entre farmácias e receba alertas quando os preços caírem."
+    "prices": "Descreva o que procura e o assistente de IA do FarmaPulso ajuda você a encontrar o produto. Compare preços entre farmácias e receba alertas quando os preços caírem.",
+    "tools": {
+      "title": "Ferramentas para gerir o negócio",
+      "lead": "Também criamos ferramentas para a nossa própria operação. Adaptamos esses processos aos sistemas da sua empresa.",
+      "office": "Das horas à fatura",
+      "officeBody": "Nossas ferramentas agrupam as horas por projeto, geram faturas em PDF e ajudam a conciliar despesas no fechamento do mês.",
+      "operations": "Controle de operações",
+      "operationsBody": "Nosso painel de controle reúne as tarefas agendadas. A equipe pode conferir o que foi executado e o que precisa de atenção.",
+      "platform": "Plataformas de dados",
+      "platformBody": "Integramos vendas, estoque e finanças no BigQuery, Snowflake ou PostgreSQL. Com o dbt, validamos os dados antes de usá-los em relatórios.",
+      "insights": "Painéis e assistentes de IA",
+      "insightsBody": "Definimos métricas no Looker, Omni ou Power BI e conectamos assistentes da OpenAI ou da Anthropic para que cada equipe consulte os dados que tem permissão para ver."
+    }
   },
   "projects": {
     "title": "Nossos projetos",
