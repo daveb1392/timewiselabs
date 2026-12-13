@@ -1,3 +1,4 @@
+import { Newsletter } from "@/components/sections/Newsletter";
 export const dynamic = "force-dynamic";
 
 import type { Metadata } from "next";
@@ -69,13 +70,14 @@ export default async function BlogIndexPage({
                   href={`/blog/${post.slug}`}
                   className="mt-4 inline-block text-sm font-semibold text-accent hover:text-accent-hover"
                 >
-                  {t("readMore")} →
+                  {t("readMore")}
                 </Link>
               </article>
             ))}
           </div>
         </div>
       </section>
+      <Newsletter />
     </>
   );
 }

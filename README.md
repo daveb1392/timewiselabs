@@ -9,7 +9,7 @@ Domain: **timewiselabs.io**
 - Next.js 16 (App Router, Turbopack)
 - next-intl for i18n (`/es`, `/pt`)
 - Tailwind CSS v4
-- Resend for the contact / application forms
+- Resend for contact, application and newsletter forms
 - TypeScript
 
 ## Routes
@@ -49,14 +49,15 @@ Labs4Change and Dream Hatch Labs, locally and in the hosting environment.
 Set `RESEND_FROM_ADDRESS` to a sender on a verified Resend domain. Production
 uses `Timewise Labs <hello@updates.labs4change.com>` until `timewiselabs.io` is
 verified; replies still go to the submitter's email address.
-Both the contact form and program application save the sender's email and name
-to that segment after delivering the inquiry to `CONTACT_FORM_TO`. Existing
-unsubscribe preferences are not explicitly changed. Resend now calls audiences
-[segments](https://resend.com/docs/dashboard/segments/migrating-from-audiences-to-segments).
+Contact and program forms post to `/api/contact` and send inquiries to
+`CONTACT_FORM_TO` through Resend. They do not enroll the sender in marketing.
 
-Contact synchronization failures are logged without rejecting an already delivered
-inquiry; the inquiry email retains the sender's details for recovery. This captures
-future submissions; older inquiry emails are not imported automatically.
+The newsletter posts to `/api/subscribe` and uses the shared
+`RESEND_AUDIENCE_ID` segment. The key needs contact read and write access.
+Existing global opt-outs are preserved. Signup does not send email. Schedule
+newsletters separately in Resend Broadcasts and include an unsubscribe link.
+Historical members of the shared segment may include past inquiries. Check
+consent before selecting recipients for a broadcast.
 
 ## Content
 

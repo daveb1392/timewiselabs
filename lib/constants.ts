@@ -2,7 +2,6 @@ export const SITE = {
   name: "Timewise Labs",
   url: "https://timewiselabs.io",
   email: "hola@timewiselabs.io",
-  calendly: "https://calendly.com/timewiselabs/30min",
   legalName: "Timewise Labs E.A.S. Unipersonal",
   ruc: "80149468",
 };

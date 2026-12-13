@@ -1,5 +1,4 @@
 import { getTranslations } from "next-intl/server";
-import { ArrowRight } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
 
@@ -20,7 +19,7 @@ export async function AiTrainingData() {
             href="/services/ai-training-data"
             className="mt-8 inline-flex items-center gap-2 rounded-md bg-accent px-6 py-3 text-sm font-semibold text-white hover:bg-accent-hover"
           >
-            {t("cta")} <ArrowRight className="h-4 w-4" />
+            {t("cta")}
           </Link>
         </div>
         <ol className="grid gap-3">

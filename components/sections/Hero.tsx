@@ -1,27 +1,48 @@
 import Image from "next/image";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
-import { Link } from "@/i18n/navigation";
+
+import { Automation } from "./Automation";
+
+// Simple Icons 13.21.0 (CC0). The labels describe tools used in development.
+const tools = [
+  ["claude", "Claude"],
+  ["googlegemini", "Gemini"],
+  ["perplexity", "Perplexity"],
+  ["github", "GitHub"],
+  ["openai", "OpenAI"],
+];
 
 export async function Hero() {
   const t = await getTranslations("hero");
   return (
-    <section className="orbit">
-      <div className="wrap hero-layout">
-        <div className="pitch">
-          <p className="kicker"><i />{t("eyebrow")}</p>
-          <h1>{t("title")}<br />{t("line")}<br /><span>{t("region")}</span></h1>
-          <p className="intro">{t("subtitle")}</p>
-          <div className="actions">
-            <Link className="pill" href="/contact">{t("ctaPrimary")} <ArrowUpRight size={19} /></Link>
-            <a className="pill outline-btn" href="#projects">{t("ctaSecondary")} <ArrowDown size={17} /></a>
+    <>
+      <section className="automation-hero">
+        <div className="wrap hero-layout">
+          <div className="pitch">
+            <p className="kicker">{t("eyebrow")}</p>
+            <h1>{t("title")}<br />{t("line")}</h1>
+            <p className="intro">{t("subtitle")}</p>
+            <div className="actions">
+              <a className="pill" href="#contact">{t("ctaPrimary")}</a>
+              <a className="text-link" href="#products">{t("ctaSecondary")}</a>
+            </div>
           </div>
+          <Automation />
         </div>
-        <div className="earth" aria-hidden="true">
-          <Image src="/latam.webp" width={1440} height={1440} unoptimized preload alt="" />
-          <span>Asunción, PY</span>
+      </section>
+      <div className="integrations">
+        <div className="wrap">
+          <p>{t("integrations")}</p>
+          <ul>
+            {tools.map(([slug, name]) => (
+              <li key={slug}>
+                <Image src={`/integrations/${slug}.svg`} width={30} height={30} alt="" />
+                {name}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
-    </section>
+    </>
   );
 }

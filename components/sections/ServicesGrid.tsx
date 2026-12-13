@@ -1,5 +1,4 @@
 import { getTranslations } from "next-intl/server";
-import { ArrowRight } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
 import { SERVICES } from "@/lib/constants";
@@ -34,7 +33,7 @@ export async function ServicesGrid() {
                   href={href}
                   className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-accent-hover"
                 >
-                  {t(`${key}.cta`)} <ArrowRight className="h-4 w-4" />
+                  {t(`${key}.cta`)}
                 </Link>
               </article>
             );

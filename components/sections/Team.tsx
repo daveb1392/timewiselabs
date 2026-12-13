@@ -1,4 +1,3 @@
-import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
 import { Link } from "@/i18n/navigation";
@@ -14,7 +13,7 @@ export async function Team({ about = false }: { about?: boolean }) {
   const MemberHeading = about ? "h2" : "h3";
 
   return (
-    <section className="team">
+    <section className="team" id="team">
       <div className="wrap">
         <p className="kicker">Timewise Labs · Asunción, PY</p>
         <Heading>{t("title")}</Heading>
@@ -29,16 +28,18 @@ export async function Team({ about = false }: { about?: boolean }) {
                   <p className="mt-1 font-medium text-accent">{t(`${key}.role`)}</p>
                 </div>
               </div>
-              <p className="my-5 max-w-lg flex-1 leading-relaxed text-text-mid">{t(`${key}.bio`)}</p>
+              <p className="mt-5 max-w-lg flex-1 leading-relaxed text-text-mid">
+                {t(`${key}.${about ? "bio" : "summary"}`)}
+              </p>
               <a href={`https://${domain}/`} className="inline-flex items-center gap-1 self-start font-semibold hover:underline">
-                {domain} <ArrowUpRight size={17} aria-hidden="true" />
+                {domain}
               </a>
             </article>
           ))}
         </div>
         {!about && (
           <Link href="/about" className="mt-8 inline-flex items-center gap-2 font-bold text-accent">
-            {t("more")} <ArrowRight size={18} />
+            {t("more")}
           </Link>
         )}
       </div>

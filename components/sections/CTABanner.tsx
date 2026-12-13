@@ -1,6 +1,6 @@
 import { getTranslations } from "next-intl/server";
 
-import { SITE } from "@/lib/constants";
+import { Link } from "@/i18n/navigation";
 
 export async function CTABanner() {
   const t = await getTranslations("ctaBanner");
@@ -10,14 +10,11 @@ export async function CTABanner() {
       <div className="mx-auto max-w-[1200px] px-6 py-20 text-center">
         <h2 className="section-title">{t("title")}</h2>
         <p className="mx-auto mt-4 max-w-xl text-text-mid">{t("subtitle")}</p>
-        <a
-          href={SITE.calendly}
-          target="_blank"
-          rel="noreferrer"
+        <Link href="/contact"
           className="pill mt-8"
         >
           {t("cta")}
-        </a>
+        </Link>
       </div>
     </section>
   );

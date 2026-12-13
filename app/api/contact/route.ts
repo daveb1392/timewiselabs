@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { createHash } from "node:crypto";
 
-import { addToAudience, getResend, withResendRetry } from "@/lib/resend";
+import { getResend, withResendRetry } from "@/lib/resend";
 
 export async function POST(req: Request) {
   try {
@@ -11,6 +11,7 @@ export async function POST(req: Request) {
     const email = field("email").toLowerCase();
     const company = field("company");
     const country = field("country");
+    const topic = field("topic");
     const source = field("source") || "contact";
     const message = source === "anthropic-program"
       ? [
@@ -37,11 +38,12 @@ export async function POST(req: Request) {
         from: process.env.RESEND_FROM_ADDRESS || "Timewise Labs <hola@timewiselabs.io>",
         to,
         replyTo: email,
-        subject: `[timewiselabs.io] ${source ?? "contact"} — ${name}`,
+        subject: `[timewiselabs.io] ${source ?? "contact"} · ${name}`,
         text: [
           `Name: ${name}`,
           `Email: ${email}`,
           company ? `Company: ${company}` : null,
+          topic ? `Project: ${topic}` : null,
           country ? `Country: ${country}` : null,
           source ? `Source: ${source}` : null,
           "",
@@ -56,15 +58,8 @@ export async function POST(req: Request) {
         notification, { idempotencyKey },
       ));
       if (error) throw new Error(`Contact email failed: ${error.message}`);
-
-      // Preserve inquiry delivery if the contact service is temporarily unavailable.
-      try {
-        await addToAudience(email, name);
-      } catch (error) {
-        console.error("[contact] Audience sync failed after inquiry delivery", error);
-      }
     } else {
-      console.log("[contact] Resend not configured. Payload:", data);
+      return NextResponse.json({ ok: false, error: "delivery_unavailable" }, { status: 503 });
     }
 
     return NextResponse.json({ ok: true });

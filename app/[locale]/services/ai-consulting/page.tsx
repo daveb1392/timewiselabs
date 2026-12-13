@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { CTABanner } from "@/components/sections/CTABanner";
-import { SITE } from "@/lib/constants";
+import { Link } from "@/i18n/navigation";
 
 type Section = { heading: string; items: string[] };
 
@@ -50,14 +50,11 @@ export default async function AIConsultingPage({
             </div>
           ))}
           <div className="mt-12 rounded-xl border border-border bg-snow p-6">
-            <a
-              href={SITE.calendly}
-              target="_blank"
-              rel="noreferrer"
+            <Link href="/contact"
               className="inline-block rounded-md bg-accent px-6 py-3 text-sm font-semibold text-white hover:bg-accent-hover"
             >
               {t("cta")}
-            </a>
+            </Link>
           </div>
         </div>
       </section>

@@ -19,22 +19,29 @@ export async function withResendRetry<T extends { error: { statusCode?: number |
   }
 }
 
-export async function addToAudience(email: string, name: string) {
+export async function subscribeToNewsletter(email: string) {
   const resend = getResend();
-  const audienceId = process.env.RESEND_AUDIENCE_ID;
-  if (!resend || !audienceId) {
-    console.error("[contact] Audience sync skipped: configure RESEND_API_KEY and RESEND_AUDIENCE_ID");
+  const segmentId = process.env.RESEND_AUDIENCE_ID;
+  if (!resend || !segmentId) throw new Error("Newsletter unavailable");
+
+  // The installed SDK embeds the email directly in the URL.
+  const existing = await withResendRetry(() =>
+    resend.contacts.get({ email: encodeURIComponent(email) }),
+  );
+  if (existing.error) {
+    if (existing.error.statusCode !== 404) throw new Error("Contact lookup failed");
+    const created = await withResendRetry(() =>
+      resend.contacts.create({ email, segments: [{ id: segmentId }] }),
+    );
+    if (created.error) throw new Error("Contact creation failed");
     return;
   }
 
-  const [firstName, ...lastName] = name.trim().split(/\s+/);
-  const { error } = await withResendRetry(() => resend.contacts.create({
-    email,
-    firstName,
-    lastName: lastName.join(" "),
-    // Existing audiences are now segments; keep the shared environment variable.
-    segments: [{ id: audienceId }],
-    // Do not explicitly reset an existing contact's unsubscribe preference.
-  }));
-  if (error) throw new Error(`Audience sync failed: ${error.message}`);
+  // Preserve global opt-outs and never disclose membership to the browser.
+  if (existing.data.unsubscribed) return;
+  const contactId = existing.data.id;
+  const result = await withResendRetry(() =>
+    resend.contacts.segments.add({ contactId, segmentId }),
+  );
+  if (result.error) throw new Error("Segment update failed");
 }

@@ -5,6 +5,7 @@ import { SITE, NAV_KEYS, NAV_HREFS, SERVICES } from "@/lib/constants";
 
 export async function Footer() {
   const t = await getTranslations("footer");
+  const newsletter = await getTranslations("newsletter");
   const tNav = await getTranslations("nav");
   const tServices = await getTranslations("services");
   const year = new Date().getFullYear();
@@ -20,7 +21,7 @@ export async function Footer() {
         </div>
         <div className="grid gap-3 text-sm">
           <p className="text-xs font-semibold uppercase tracking-wide text-text-light">{t("navHeading")}</p>
-          {NAV_KEYS.map((key) => (
+          {NAV_KEYS.filter(key => key !== "projects").map((key) => (
             <Link key={key} href={NAV_HREFS[key]} className="text-text-mid hover:text-navy">
               {tNav(key)}
             </Link>
@@ -39,6 +40,7 @@ export async function Footer() {
           <a href={`mailto:${SITE.email}`} className="text-text-mid hover:text-navy">
             {SITE.email}
           </a>
+          <Link href="/#newsletter" className="text-text-mid hover:text-navy">{newsletter("label")}</Link>
           <p className="mt-2 text-xs font-semibold uppercase tracking-wide text-text-light">{t("legalHeading")}</p>
           <Link href="/privacy" className="text-text-mid hover:text-navy">{t("privacy")}</Link>
           <Link href="/terms" className="text-text-mid hover:text-navy">{t("terms")}</Link>

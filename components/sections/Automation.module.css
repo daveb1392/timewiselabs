@@ -1,0 +1,111 @@
+.flow {
+  container-type: inline-size;
+  position: absolute;
+  right: -3%;
+  width: 49%;
+  aspect-ratio: 600 / 560;
+  isolation: isolate;
+}
+.flow::before {
+  content: "";
+  position: absolute;
+  inset: -16%;
+  z-index: -1;
+  background: radial-gradient(circle, #78e48538, transparent 48%),
+    radial-gradient(#90eebe47 .9px, transparent 1px) center / 18px 18px;
+  mask-image: radial-gradient(ellipse, #000 18%, transparent 72%);
+}
+.tracks, .core, .spark, .message, .draft, .stock, .dispatch, .received, .control { position: absolute; }
+.tracks { inset: 0; width: 100%; height: 100%; }
+.tracks [data-signal] {
+  stroke: #ddff99;
+  stroke-width: 4;
+  opacity: 0;
+  filter: drop-shadow(0 0 5px #60ffbe);
+}
+.core {
+  width: 56%;
+  filter: drop-shadow(0 0 10px #51ffd55c);
+  top: 43.75%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.spark {
+  left: 50%;
+  top: 43.75%;
+  width: 8%;
+  height: auto;
+  transform: translate(-50%,-50%);
+  color: #edffdc;
+  filter: drop-shadow(0 0 12px #bfff72);
+}
+.message, .draft, .stock, .dispatch, .received {
+  display: flex;
+  gap: 1.7cqw;
+  align-items: center;
+  border-radius: 2.8cqw;
+  border: 1px solid #c6ffe938;
+  box-shadow: 0 15px 40px #0003, inset 0 1px 0 #fff1;
+  background: linear-gradient(110deg, #1a3933, #102923);
+  color: #f7fff9;
+  padding: 2cqw 2.4cqw;
+  font-size: clamp(11px, 3.05cqw, 18px);
+  letter-spacing: -.035em;
+  line-height: 1.35;
+  font-weight: 650;
+}
+.message { top: 4%; left: 0; }
+.stock { right: 0; top: 10%; }
+.draft { top: 58%; right: 0; }
+.dispatch { top: 91%; left: 50%; transform: translate(-50%, -50%); white-space: nowrap; }
+.received { top: 58%; left: 0; }
+.truck { opacity: 0; filter: drop-shadow(0 0 10px #d5fa8b80); }
+
+.flow small {
+  display: block;
+  font-size: clamp(10px, 2.25cqw, 14px);
+  letter-spacing: 0;
+  font-weight: 550;
+  color: #b7cfbf;
+  margin-bottom: .45cqw;
+}
+.flow > div :is(img,svg) { width: 5.4cqw; height: auto; color: var(--lime); }
+.message img { filter: invert(90%) sepia(45%) saturate(590%) hue-rotate(75deg); }
+.flow[data-step="message"] .message,
+.flow[data-step="stock"] .stock,
+.flow[data-step="draft"] .draft,
+.flow[data-step="approved"] .draft,
+.flow[data-step="dispatch"] .dispatch,
+.flow[data-step="received"] .received,
+.flow[data-step="confirmed"] :is(.message,.received) {
+  border-color: #cdff87;
+  box-shadow: 0 0 30px #aeff5829, inset 0 0 22px #acfa5d11;
+}
+.flow[data-step="approved"] .draft,
+.flow[data-step="dispatch"] .dispatch,
+.flow:is([data-step="received"],[data-step="confirmed"]) .received {
+  background: var(--lime);
+  color: var(--ink);
+}
+.flow[data-step="approved"] .draft :is(svg,small),
+.flow[data-step="dispatch"] .dispatch :is(svg,small),
+.flow:is([data-step="received"],[data-step="confirmed"]) .received :is(svg,small) { color: #1f482b; }
+.control {
+  bottom: 1%;
+  right: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #d2ebdd;
+  border: 1px solid #ffffff40;
+  cursor: pointer;
+}
+.control:is(:hover,:focus-visible) { color: var(--lime); border-color: currentColor; }
+@media (prefers-reduced-motion: no-preference) {
+  .flow > div { transition: border-color .35s, box-shadow .35s, color .3s; }
+}
+@media (width < 760px) {
+  .flow { position: relative; width: min(100%,500px); right: auto; margin-block: 26px 10px; }
+}

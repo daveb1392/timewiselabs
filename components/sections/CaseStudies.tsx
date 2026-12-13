@@ -1,5 +1,4 @@
 import { getTranslations } from "next-intl/server";
-import { ArrowRight } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
 
@@ -22,7 +21,7 @@ export async function CaseStudies({ showViewAll = true }: { showViewAll?: boolea
               href="/case-studies"
               className="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-accent-hover"
             >
-              {t("viewAll")} <ArrowRight className="h-4 w-4" />
+              {t("viewAll")}
             </Link>
           )}
         </div>

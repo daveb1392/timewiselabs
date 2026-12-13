@@ -1,0 +1,89 @@
+.work {
+  color: var(--ink);
+  padding-top: clamp(54px, 6vw, 92px);
+}
+.title { display: flex; justify-content: space-between; align-items: flex-end; gap: 22px; margin-bottom: 18px; }
+.title a { flex-shrink: 0; padding-bottom: 5px; color: #196047; text-decoration: underline; text-underline-offset: 5px; }
+.work :global(.kicker) { color: #196047; margin-bottom: 14px; }
+.index { display: flex; flex-wrap: wrap; gap: 8px 24px; padding-block: 8px; }
+.index a { color: #196047; font-size: 15px; font-weight: 650; padding-block: 7px; border-bottom: 1px solid #afc4b6; }
+.index a:hover { color: var(--ink); border-color: currentColor; }
+.row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 7%;
+  align-items: center;
+  padding: clamp(44px, 5vw, 76px) 0;
+  --highlight: #d5fa8b;
+  --wash: #ecf3e4;
+  --wire: #347550;
+}
+.row + .row { border-top: 1px solid var(--line); }
+.row:nth-of-type(2) { --highlight: #bceafa; --wash: #e6f2f5; --wire: #156980; }
+.row:nth-of-type(3) { --highlight: #ffdc94; --wash: #f8f2e3; --wire: #936317; }
+.copy h3 {
+  font: 520 clamp(29px, 2.8vw, 43px)/1.14 var(--font-display), sans-serif;
+  letter-spacing: -.05em;
+  text-wrap: balance;
+}
+.copy h3 + p { font-size: clamp(16px,1.26vw,19px); line-height: 1.65; color: #3b544a; margin: 20px 0 28px; max-width: 46ch; }
+.copy a { font-size: 15px; color: white; background: var(--ink); padding: 14px 23px; }
+.copy a:hover { background: #235b41; }
+.graph {
+  background: radial-gradient(#1837241a 1px, transparent 1px) center / 16px 16px, var(--wash);
+  border-radius: 24px;
+  padding: clamp(20px, 2.25vw, 34px);
+  font-size: clamp(14px, 1.1vw, 16px);
+}
+.options { display: flex; background: #ffffffc7; border-radius: 40px; padding: 4px; margin: 0 auto 26px; width: fit-content; max-width: 100%; }
+.options button { border-radius: 30px; cursor: pointer; padding: 9px 16px; font-weight: 650; line-height: 1.25; }
+.options button[aria-pressed=true] { background: var(--ink); color: white; }
+.options button[aria-pressed=false]:hover { background: var(--wash); }
+.pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+.node {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  padding: 12px 6px;
+  border-radius: 12px;
+  margin-inline: 4%;
+  font-weight: 680;
+  letter-spacing: -.02em;
+  background: white;
+  border: 1px solid #18372422;
+  box-shadow: 0 5px 12px #18372408;
+}
+.node svg { flex-shrink: 0; color: var(--wire); }
+.logic .node { width: fit-content; color: white; margin: auto; padding: 13px 22px; background: var(--ink); }
+.logic svg { color: var(--highlight); }
+.wires { width: 100%; height: 38px; display: block; fill: none; stroke: #6e857e80; stroke-width: 1.6; }
+.active { stroke: var(--wire); stroke-width: 2.2; }
+.pair[data-alternate="false"] :first-child.node,
+.pair[data-alternate="true"] :last-child.node { background: var(--highlight); border-color: var(--wire); }
+.graph p { text-align: center; margin: 21px auto 0; line-height: 1.48; min-height: 3em; max-width: 48ch; text-wrap: pretty; font-weight: 550; }
+@media (prefers-reduced-motion: no-preference) {
+  .wires:last-of-type .active { animation: trace .46s ease-out; }
+  @keyframes trace { from { stroke-dasharray: 180; stroke-dashoffset: -180; } to { stroke-dasharray: 180; stroke-dashoffset: 0; } }
+}
+@media (width >= 900px) {
+  .row:nth-of-type(even) .graph { grid-column: 1; grid-row: 1; }
+}
+@media (width < 900px) {
+  .index { gap: 6px 16px; }
+  .title { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .row { grid-template-columns: minmax(0,1fr); gap: 24px; }
+  .copy { display: contents; }
+  .work .copy :global(.kicker) { margin-bottom: -10px; }
+  .copy h3 + p { max-width: 60ch; margin: -8px 0 0; }
+  .copy a { grid-row: 5; justify-self: start; }
+}
+@media (width < 520px), (900px <= width < 1120px) {
+  .node { flex-direction: column; gap: 5px; line-height: 1.2; }
+  .logic .node { flex-direction: row; }
+  .graph { padding: 18px 10px; }
+  .options button { padding: 9px 11px; }
+  .wires { height: 29px; }
+  .graph p { padding-inline: 6px; }
+}

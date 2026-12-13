@@ -1,3 +1,4 @@
+import { Newsletter } from "@/components/sections/Newsletter";
 import { PublishedArticleLink } from "@/components/PublishedArticleLink";
 export const dynamic = "force-dynamic";
 
@@ -103,6 +104,7 @@ export default async function BlogPostPage({
         </div>
       </article>
       <CTABanner />
+      <Newsletter />
     </>
   );
 }

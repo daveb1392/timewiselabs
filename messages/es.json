@@ -8,14 +8,14 @@
   "nav": {
     "home": "Inicio",
     "services": "Servicios",
-    "caseStudies": "Casos de uso",
+    "caseStudies": "Todos los casos de uso",
     "blog": "Blog",
-    "about": "Quiénes somos",
+    "about": "Equipo",
     "contact": "Contacto",
-    "bookCall": "Agendar llamada",
+    "bookCall": "Hablemos",
     "menu": "Menú",
     "products": "Productos",
-    "projects": "Proyectos"
+    "projects": "Casos de uso"
   },
   "languageSwitcher": {
     "label": "Idioma",
@@ -23,13 +23,13 @@
     "pt": "Português"
   },
   "hero": {
-    "eyebrow": "Asunción, Paraguay",
-    "title": "IA y software",
-    "line": "a medida para",
-    "region": "Latinoamérica.",
-    "subtitle": "Creamos agentes de IA, productos digitales y plataformas de datos para empresas de la región.",
-    "ctaPrimary": "Hablemos",
-    "ctaSecondary": "Ver proyectos"
+    "eyebrow": "IA y software a medida para Latinoamérica",
+    "title": "Automatiza con IA",
+    "line": "el trabajo repetitivo.",
+    "subtitle": "Escribimos código a medida para conectar tus sistemas y automatizar cotizaciones, pedidos e informes con agentes de IA.",
+    "ctaPrimary": "Hablar de mi proyecto",
+    "ctaSecondary": "Ver nuestros productos",
+    "integrations": "Herramientas que usamos para desarrollar software"
   },
   "trustBar": {
     "label": "Trabajamos con el stack moderno de datos e IA",
@@ -115,9 +115,10 @@
     ]
   },
   "ctaBanner": {
-    "title": "Hablemos de tu proyecto",
-    "subtitle": "En 30 minutos revisamos tu idea y definimos qué probar primero.",
-    "cta": "Agendar llamada"
+    "label": "Contacto",
+    "title": "¿Qué te gustaría automatizar?",
+    "subtitle": "Cuéntanos qué tarea se repite y qué herramientas usas. Revisamos tu caso y te proponemos por dónde empezar.",
+    "cta": "Hablemos de tu proyecto"
   },
   "servicesPage": {
     "title": "Servicios",
@@ -177,7 +178,7 @@
   },
   "aboutPage": {
     "title": "Quiénes somos",
-    "lead": "Somos David y Mario. Desde Asunción trabajamos directamente con tu equipo, desde las primeras pruebas hasta el lanzamiento.",
+    "lead": "En Timewise Labs trabajas directamente con David y Mario, desde la primera llamada hasta el lanzamiento. Atendemos en español, portugués e inglés.",
     "paragraphs": [
       "En Paraguay, construimos Asukeai para ayudar a la gente a encontrar planes cerca de casa. Con FarmaPulso, abordamos otra pregunta cotidiana. ¿En qué farmacia conviene comprar un medicamento y cómo ha cambiado su precio?",
       "Cuando trabajamos con tu empresa, empezamos del mismo modo. Nos sentamos con quienes hacen la tarea, observamos dónde pierden tiempo y probamos una solución con ejemplos reales. Después la integramos en sus herramientas y les enseñamos a mantenerla."
@@ -187,14 +188,16 @@
       "name": "Timewise Labs E.A.S. Unipersonal",
       "ruc": "RUC: 80149468"
     },
-    "more": "Conoce al equipo",
+    "more": "Ver experiencia del equipo",
     "david": {
-      "role": "Consultor de datos e IA",
-      "bio": "David diseña plataformas de datos y desarrolla agentes de IA que automatizan tareas como preparar informes y responder consultas de negocio. Ha formado a más de 16.000 alumnos en Looker y LookML."
+      "role": "Ingeniería analítica y desarrollo de productos",
+      "summary": "David cofundó AEcamp y fundó Labs4Change. Ha trabajado con startups y grandes empresas para crear plataformas de datos y ha formado a más de 16.000 estudiantes en ingeniería analítica.",
+      "bio": "David lleva más de diez años trabajando con startups y grandes empresas. Fue ingeniero sénior de analítica en Datatonic, cofundó AEcamp y fundó Labs4Change. Ha liderado migraciones de plataformas para más de 1.000 usuarios y ha formado a más de 16.000 estudiantes en ingeniería analítica. En Timewise Labs desarrolla productos como Asukeai e integra agentes de IA en los sistemas que usan sus clientes."
     },
     "mario": {
       "role": "Ingeniero de analítica",
-      "bio": "Mario conecta datos de distintas fuentes y define cómo se calcula cada métrica. Así, los equipos pueden consultar las mismas cifras en un tablero de Looker o a través de un agente de IA."
+      "bio": "Mario conecta datos de distintas fuentes y define cómo se calcula cada métrica. Así, los equipos pueden consultar las mismas cifras en un tablero de Looker o a través de un agente de IA.",
+      "summary": "Mario conecta datos de ventas, finanzas y operaciones. Define las métricas que usan los equipos en sus tableros y en las consultas a sus agentes de IA."
     }
   },
   "contactPage": {
@@ -202,14 +205,16 @@
     "subtitle": "Cuéntanos brevemente sobre tu empresa y el desafío que tienes. Respondemos en menos de 24 horas hábiles.",
     "form": {
       "name": "Nombre",
-      "email": "Email corporativo",
+      "email": "Email",
       "company": "Empresa",
       "country": "País",
-      "message": "Cuéntanos sobre tu proyecto",
+      "message": "¿En qué podemos ayudarte?",
       "submit": "Enviar mensaje",
       "submitting": "Enviando...",
       "success": "Mensaje recibido. Te contactaremos pronto.",
-      "error": "Algo salió mal. Por favor intenta de nuevo o escríbenos directamente."
+      "error": "No pudimos enviar el mensaje. Escríbenos a hola@timewiselabs.io.",
+      "remove": "Quitar tema",
+      "topic": "Proyecto"
     },
     "alternative": {
       "heading": "También puedes escribirnos directamente",
@@ -218,8 +223,8 @@
   },
   "privacyPage": {
     "title": "Política de privacidad",
-    "lastUpdated": "Última actualización: 1 de junio de 2026",
-    "body": "Timewise Labs E.A.S. Unipersonal respeta tu privacidad. Recopilamos solo los datos necesarios para responder a tus consultas y prestar nuestros servicios. No vendemos ni compartimos tus datos con terceros sin tu consentimiento expreso. Para más detalles o para ejercer tus derechos sobre tus datos, escríbenos a hola@timewiselabs.io."
+    "lastUpdated": "Última actualización el 12 de diciembre de 2026",
+    "body": "Timewise Labs E.A.S. Unipersonal usa los datos de tu consulta para responderte y prestar nuestros servicios. Enviar una consulta no te suscribe a la newsletter. Si decides suscribirte, guardamos tu correo en la lista compartida con Labs4Change y Dream Hatch Labs para enviarte contenidos sobre IA y datos. Usamos Resend para gestionar esa lista y enviar correos. Puedes darte de baja desde cada newsletter. Para consultar o solicitar cambios en tus datos, escríbenos a hola@timewiselabs.io."
   },
   "termsPage": {
     "title": "Términos y condiciones",
@@ -256,28 +261,20 @@
     "sectionTitle": "Preguntas frecuentes",
     "items": [
       {
-        "question": "¿Trabajan con empresas fuera de Paraguay?",
-        "answer": "Sí. Aunque nuestra sede está en Asunción, la mayoría de nuestros proyectos son con empresas en Argentina, Brasil y otros países de LATAM. Trabajamos en remoto y viajamos cuando hace sentido."
+        "question": "¿Tengo que cambiar los sistemas que ya uso?",
+        "answer": "Primero revisamos qué datos podemos leer y actualizar en tus herramientas actuales. Si hay una limitación de acceso o una integración que requiere otra licencia, la identificamos antes de presupuestar."
       },
       {
-        "question": "¿Qué tamaño de empresa atienden?",
-        "answer": "Desde startups en serie A que necesitan su primera plataforma de datos, hasta corporaciones con stacks consolidados que quieren modernizar capas específicas. Si la conversación tiene sentido, lo decimos en la primera llamada."
+        "question": "¿Cómo empieza un proyecto?",
+        "answer": "En una llamada de 30 minutos revisamos una tarea real y acordamos cómo medir la mejora, por ejemplo, el tiempo que lleva preparar una cotización. Después definimos el alcance y el costo de una primera versión."
+      },
+      {
+        "question": "¿Qué decisiones toma la IA?",
+        "answer": "Lo definimos con tu equipo. Por ejemplo, el agente puede consultar stock y redactar una respuesta, mientras un vendedor confirma el precio y autoriza el envío."
       },
       {
         "question": "¿Cómo cobran?",
-        "answer": "Cobramos por proyecto cerrado, por retainer mensual o por horas, según el tipo de trabajo. En la primera llamada definimos el modelo que mejor encaja."
-      },
-      {
-        "question": "¿En qué idiomas trabajan?",
-        "answer": "Español, portugués e inglés. Toda nuestra documentación interna y entregables pueden hacerse en cualquiera de los tres."
-      },
-      {
-        "question": "¿Tienen exclusividad?",
-        "answer": "No. Trabajamos con varios clientes en paralelo. Definimos cláusulas de no competencia o protección de información cuando hace sentido para el proyecto."
-      },
-      {
-        "question": "¿Cómo empezamos?",
-        "answer": "Una llamada de 30 minutos para entender tu contexto. Si tiene sentido, mandamos una propuesta concreta en 48 horas con scope, timeline y precio."
+        "answer": "Para un proyecto con alcance definido cotizamos un precio cerrado. Para mantenimiento o mejoras continuas podemos acordar una tarifa mensual o por hora."
       }
     ]
   },
@@ -404,7 +401,7 @@
     "indexSubtitle": "Notas, lecciones y opiniones de proyectos reales en datos e IA, escritas para equipos en LATAM.",
     "readMore": "Leer artículo",
     "minRead": "min de lectura",
-    "backToBlog": "← Volver al blog"
+    "backToBlog": "Volver al blog"
   },
   "nav2": {
     "blog": "Blog",
@@ -412,7 +409,7 @@
     "resources": "Recursos"
   },
   "anthropicProgram": {
-    "metaTitle": "Programa de certificación Anthropic — 10 cupos · Timewise Labs",
+    "metaTitle": "Programa de certificación Anthropic · 10 cupos · Timewise Labs",
     "metaDescription": "Buscamos 10 freelancers en LATAM para certificarse como Anthropic Certified y unirse a nuestro programa de partners. Sin costo. Acompañamiento completo.",
     "eyebrow": "Programa de certificación · 10 cupos abiertos",
     "title": "Certifícate con Anthropic, sin pagar nada, y trabaja con nosotros",
@@ -661,8 +658,8 @@
     "events": "¿Qué hay para hacer este fin de semana? El asistente de IA de Asukeai encuentra conciertos, talleres y otros eventos según tus gustos y tu ciudad.",
     "prices": "Describe lo que buscas y el asistente de IA de FarmaPulso te ayuda a encontrarlo. Compara precios entre farmacias y recibe alertas cuando bajen.",
     "tools": {
-      "title": "Herramientas para gestionar el negocio",
-      "lead": "También creamos herramientas para nuestra propia operación. Adaptamos esos procesos a los sistemas de tu empresa.",
+      "title": "Cómo gestionamos la operación",
+      "lead": "Usamos herramientas propias para facturar y supervisar tareas. También implementamos plataformas de datos para otros equipos.",
       "office": "De las horas a la factura",
       "officeBody": "Nuestras herramientas agrupan las horas por proyecto, generan facturas en PDF y ayudan a conciliar gastos al cierre de mes.",
       "operations": "Control de operaciones",
@@ -674,16 +671,138 @@
     }
   },
   "projects": {
-    "title": "En qué trabajamos",
-    "all": "Todos los servicios",
-    "ai": {
-      "title": "Agentes de IA"
+    "label": "Prueba los ejemplos",
+    "title": "¿Qué le quita tiempo a tu equipo?",
+    "collections": {
+      "category": "Finanzas",
+      "headline": "Evita reclamar una factura que ya se pagó",
+      "description": "Antes de escribirle al cliente, el sistema compara las facturas vencidas con los últimos movimientos del banco. Prueba qué pasa si el pago ya entró.",
+      "cta": "Automatizar mis cobranzas",
+      "topic": "Seguimiento de cobranzas",
+      "condition": "Estado del pago",
+      "first": "Sin pagar",
+      "second": "Pago recibido",
+      "inputA": "Facturas",
+      "inputB": "Banco",
+      "action": "Verificar el pago",
+      "outcomeA": "Preparar aviso",
+      "outcomeB": "Cerrar factura",
+      "resultA": "El equipo recibe un recordatorio listo para revisar y enviar al cliente.",
+      "resultB": "El sistema registra el pago y cancela el recordatorio antes de enviarlo.",
+      "short": "Cobranzas"
     },
-    "product": {
-      "title": "Productos digitales"
+    "quotes": {
+      "category": "Ventas",
+      "headline": "Cotiza sin buscar precios en planillas",
+      "description": "Tu cliente elige la cantidad en un portal. El sistema consulta su lista de precios y aplica tus reglas de descuento. En este ejemplo, ventas revisa los pedidos de 100 unidades o más.",
+      "cta": "Crear mi cotizador",
+      "topic": "Cotizador para distribuidores",
+      "condition": "Cantidad solicitada",
+      "first": "20 unidades",
+      "second": "120 unidades",
+      "inputA": "Pedido",
+      "inputB": "Precios",
+      "action": "Calcular el total",
+      "outcomeA": "Generar PDF",
+      "outcomeB": "Pedir aprobación",
+      "resultA": "El cliente puede descargar su cotización en el momento.",
+      "resultB": "El vendedor recibe el precio sugerido y revisa el descuento antes de compartirlo.",
+      "short": "Cotizaciones"
     },
-    "data": {
-      "title": "Plataformas de datos"
-    }
+    "close": {
+      "category": "Datos y operaciones",
+      "headline": "Detecta diferencias antes del cierre",
+      "description": "Comparamos las ventas de tu tienda con los registros contables. Si hay una diferencia, el equipo puede ir directamente a los pedidos que debe revisar.",
+      "cta": "Simplificar mi cierre mensual",
+      "topic": "Conciliación de ventas",
+      "condition": "Estado de las ventas",
+      "first": "Todo coincide",
+      "second": "Falta una venta",
+      "inputA": "Tienda online",
+      "inputB": "Contabilidad",
+      "action": "Conciliar ventas",
+      "outcomeA": "Publicar informe",
+      "outcomeB": "Avisar a finanzas",
+      "resultA": "El tablero se actualiza con las ventas y el margen de cada sucursal.",
+      "resultB": "El informe queda en pausa. Finanzas recibe el número de pedido que falta.",
+      "short": "Cierre mensual"
+    },
+    "catalog": "Comparación de productos"
+  },
+  "automation": {
+    "label": "Ejemplo de pedido por WhatsApp con control de stock, aprobación, despacho y confirmación de entrega.",
+    "request": "Necesito 20 cajas",
+    "stock": "Inventario",
+    "available": "20 disponibles",
+    "draft": "Ventas",
+    "approval": "Por aprobar",
+    "pause": "Pausar animación",
+    "play": "Reproducir animación",
+    "approved": "Pedido aprobado",
+    "shipped": "Despachado",
+    "warehouse": "Depósito",
+    "dispatch": "Despacho",
+    "sent": "Pedido en camino",
+    "customer": "Cliente",
+    "delivery": "Entrega",
+    "received": "20 cajas recibidas",
+    "thanks": "¡Llegaron las 20 cajas!"
+  },
+  "newsletter": {
+    "label": "Newsletter",
+    "title": "Ideas de IA para probar en tu empresa",
+    "body": "Recibe ejemplos de automatización y guías para decidir qué tareas delegar a un agente y cuáles mantener en manos de tu equipo.",
+    "preview": "Leer un ejemplo sobre agentes de IA",
+    "email": "Correo para la newsletter",
+    "placeholder": "tu@empresa.com",
+    "submit": "Suscribirme",
+    "pending": "Enviando…",
+    "success": "Solicitud recibida. Si ya te habías dado de baja, respetamos esa preferencia.",
+    "error": "No pudimos registrar tu solicitud. Inténtalo de nuevo.",
+    "consent": "Te sumas a la lista de IA y datos que compartimos con Labs4Change y Dream Hatch Labs. Puedes darte de baja en cualquier momento.",
+    "privacy": "Privacidad"
+  },
+  "matching": {
+    "label": "FarmaPulso por dentro",
+    "title": "¿Es el mismo producto o solo se parece?",
+    "stages": [
+      {
+        "title": "Recopilar los catálogos",
+        "body": "Recogemos los precios publicados por las farmacias de Paraguay junto con el nombre, la marca, el código de barras y la fecha de consulta."
+      },
+      {
+        "title": "Unificar nombres y medidas",
+        "body": "Ordenamos abreviaturas y unidades. Así podemos leer «200ML» y «200 ml» como la misma cantidad sin perder el tamaño del envase."
+      },
+      {
+        "title": "Identificar el mismo producto",
+        "body": "El motor compara códigos de barras. Cuando faltan, busca coincidencias de marca, nombre, concentración y presentación. Cambia el tamaño del envase en el ejemplo para ver el efecto."
+      },
+      {
+        "title": "Validar las ofertas",
+        "body": "Verificamos la presentación y la antigüedad del precio. Si los envases difieren, evitamos mostrar un ahorro que solo se explica por la diferencia de tamaño."
+      },
+      {
+        "title": "Guardar el historial de precios",
+        "body": "Los cambios de precio se guardan por producto y farmacia. El historial permite seguir la evolución de cada oferta y activar alertas de precio."
+      },
+      {
+        "title": "Consultar el catálogo con IA",
+        "body": "El asistente interpreta la pregunta y consulta el buscador y el comparador. Los precios de su respuesta provienen de las ofertas que encuentra en el catálogo."
+      }
+    ],
+    "demo": "Simulación con datos ficticios",
+    "a": "Farmacia A",
+    "b": "Farmacia B",
+    "nameA": "Brisa · Champú 200 ml",
+    "nameB": "Shampoo Brisa {size}ML",
+    "choose": "Envase de la farmacia B",
+    "same": "Mismo producto y presentación",
+    "different": "Envases distintos. Se comparan por separado.",
+    "question": "¿Dónde cuesta menos el de 200 ml?",
+    "compare": "En la farmacia B cuesta Gs. 29.000. Para el mismo envase, son Gs. 6.000 menos que en la farmacia A.",
+    "separate": "Solo la farmacia A ofrece el de 200 ml en este ejemplo. El precio de la farmacia B corresponde al de 100 ml.",
+    "topic": "Integración y comparación de catálogos",
+    "cta": "Conectar mis catálogos"
   }
 }

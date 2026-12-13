@@ -1,5 +1,4 @@
 import { getTranslations } from "next-intl/server";
-import { ArrowRight } from "lucide-react";
 
 type Item = { tag: string; title: string; body: string; cta: string };
 
@@ -24,7 +23,7 @@ export async function Resources() {
               <h3 className="mt-4 font-display text-xl text-navy">{item.title}</h3>
               <p className="mt-3 text-text-mid leading-relaxed">{item.body}</p>
               <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-accent">
-                {item.cta} <ArrowRight className="h-4 w-4" />
+                {item.cta}
               </span>
             </article>
           ))}

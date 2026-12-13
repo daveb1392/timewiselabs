@@ -1,5 +1,5 @@
 import { getTranslations } from "next-intl/server";
-import { ArrowUpRight, Orbit } from "lucide-react";
+import { Orbit } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { SITE, NAV_HREFS } from "@/lib/constants";
 import { LanguageSwitcher } from "./LanguageSwitcher";
@@ -7,7 +7,7 @@ import { MobileMenu } from "./MobileMenu";
 
 export async function Navbar() {
   const t = await getTranslations("nav");
-  const links = (["projects", "about", "products", "blog"] as const).map(key => (
+  const links = (["projects", "services", "products", "about"] as const).map(key => (
     <Link key={key} href={NAV_HREFS[key]}>{t(key)}</Link>
   ));
   return (
@@ -17,13 +17,14 @@ export async function Navbar() {
         <nav className="hidden lg:flex">{links}</nav>
         <div className="flex items-center gap-5">
           <LanguageSwitcher />
-          <a href={SITE.calendly} target="_blank" rel="noreferrer" className="pill booking">
-            {t("bookCall")} <ArrowUpRight size={17} />
-          </a>
+          <Link href="/#contact" className="pill booking">
+            {t("bookCall")}
+          </Link>
           <MobileMenu label={t("menu")}>
             {links}
             <Link href="/contact">{t("contact")}</Link>
-            <a href={SITE.calendly}>{t("bookCall")}</a>
+            <Link href="/blog">{t("blog")}</Link>
+            <Link href="/#newsletter">Newsletter</Link>
           </MobileMenu>
         </div>
       </div>
